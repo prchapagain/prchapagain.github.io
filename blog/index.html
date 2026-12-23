@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Blog — Articles &amp; Digital Research | PR Chapagain Labs</title>
+  <meta name="description" content="In-depth blog posts by PR Chapagain on Nepali calendars (Bikram Sambat), Madal &amp; MeroBaja VST plugins, browser tools, and HLS streaming — in English and Nepali." />
+  <meta name="keywords" content="PR Chapagain blog, Nepali tech blog, NepDate Patro, Madal VST guide, MeroBaja Pro, CV Maker guide, MeroTube HLS" />
+  <meta name="author" content="PR Chapagain" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://prchapagain.com.np/blog/" />
+  <link rel="alternate" hreflang="en" href="https://prchapagain.com.np/blog/" />
+  <link rel="alternate" hreflang="ne" href="https://prchapagain.com.np/blog/" />
+  <link rel="alternate" hreflang="x-default" href="https://prchapagain.com.np/blog/" />
+  <meta name="theme-color" content="#05070b" />
+  <link rel="icon" href="../favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
+  <link rel="manifest" href="../site.webmanifest" />
+  <meta property="og:site_name" content="PR Chapagain Labs" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ne_NP" />
+  <meta property="og:url" content="https://prchapagain.com.np/blog/" />
+  <meta property="og:title" content="Blog — Articles &amp; Digital Research | PR Chapagain Labs" />
+  <meta property="og:description" content="In-depth blog posts by PR Chapagain on Nepali calendars (Bikram Sambat), Madal &amp; MeroBaja VST plugins, browser tools, and HLS streaming — in English and Nepali." />
+  <meta property="og:image" content="https://prchapagain.com.np/assets/img/thumbs/lab.jpg" />
+  <meta property="og:image:secure_url" content="https://prchapagain.com.np/assets/img/thumbs/lab.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Blog — Articles &amp; Digital Research | PR Chapagain Labs" />
+  
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://prchapagain.com.np/blog/" />
+  <meta name="twitter:title" content="Blog — Articles &amp; Digital Research | PR Chapagain Labs" />
+  <meta name="twitter:description" content="In-depth blog posts by PR Chapagain on Nepali calendars (Bikram Sambat), Madal &amp; MeroBaja VST plugins, browser tools, and HLS streaming — in English and Nepali." />
+  <meta name="twitter:image" content="https://prchapagain.com.np/assets/img/thumbs/lab.jpg" />
+  <meta name="twitter:image:alt" content="Blog — Articles &amp; Digital Research | PR Chapagain Labs" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/universe.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://prchapagain.com.np/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://prchapagain.com.np/blog/"}]},{"@type":"Blog","name":"PR Chapagain Labs Blog","url":"https://prchapagain.com.np/blog/","description":"In-depth articles and technical research by PR Chapagain.","inLanguage":["en","ne"],"blogPost":[{"@type":"BlogPosting","headline":"NepDate Patro: A Comprehensive Nepali Calendar","url":"https://prchapagain.com.np/blog/nepdate-patro/","datePublished":"2024-09-01"},{"@type":"BlogPosting","headline":"CV Maker: Privacy-First Browser Resume Builder","url":"https://prchapagain.com.np/blog/cv-maker/","datePublished":"2024-07-26"},{"@type":"BlogPosting","headline":"MeroBaja Pro VST: Eastern Virtual Instruments","url":"https://prchapagain.com.np/blog/merobaja-pro-vst/","datePublished":"2024-02-04"},{"@type":"BlogPosting","headline":"Nepali Madal VST: Digitizing the National Drum","url":"https://prchapagain.com.np/blog/madalvst-by-pk/","datePublished":"2024-02-03"},{"@type":"BlogPosting","headline":"MeroTube & Nepali FM Radio Player","url":"https://prchapagain.com.np/blog/fm-player/","datePublished":"2023-11-02"}]}]}</script>
+  
+</head>
+<body class="">
+  <canvas id="cosmos-canvas" aria-hidden="true"></canvas>
+  <div id="warp-curtain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a href="../" class="brand" aria-label="PR Chapagain Labs Home">
+      <span class="brand-orb" aria-hidden="true">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/><circle cx="17" cy="7" r="1.4" fill="currentColor" stroke="none"/></svg>
+      </span>
+      <span>PR Chapagain <span style="color:var(--gold);font-weight:500;" data-t="brand_sub">Labs</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary realms">
+      <a class="nav-link "  href="../" data-t="nav_home">Home</a><a class="nav-link active" aria-current="page" href="../blog/" data-t="nav_blog">Blog</a><a class="nav-link "  href="../writings/" data-t="nav_writings">Sahitya</a><a class="nav-link "  href="../lab/" data-t="nav_lab">Lab</a><a class="nav-link "  href="../projects/" data-t="nav_projects">Projects</a><a class="nav-link "  href="../about/" data-t="nav_about">About</a><a class="nav-link "  href="../contact/" data-t="nav_contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button type="button" class="icon-btn" data-ambient-btn aria-label="Toggle ambient Himalayan sound" title="Ambient Soundscape">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      </button>
+      <button type="button" class="icon-btn cmd-trigger" id="cmd-trigger" aria-label="Warp Drive Search">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <span class="cmd-label" data-t="warp_label">Warp</span>
+        <span class="kbd">⌘K</span>
+      </button>
+      <button type="button" class="icon-btn" id="lang-toggle" aria-label="Switch language between English and Nepali">ने</button>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch theme"></button>
+    </div>
+  </header>
+
+  <main class="page-enter">
+    
+  <section class="realm-hero">
+    <div class="realm-bg" aria-hidden="true">
+      <img src="../assets/img/thumbs/lab.jpg" alt="PR Chapagain Labs Blog" />
+      <div class="realm-vignette"></div>
+    </div>
+    <div class="container">
+      <span class="eyebrow" data-t="bl_eyebrow">Blog · Feed &amp; Articles</span>
+      <h1 class="realm-hero-title" data-t="bl_title">Blog</h1>
+      <p class="realm-hero-sub" data-t="bl_sub">In-depth guides on Nepali calendars, folk audio plugins, web utilities, and streaming — read, expand, like, comment &amp; share.</p>
+    </div>
+  </section>
+
+  <section class="realm-body">
+    <div class="container">
+      <div class="toolbar" style="max-width:720px;margin:0 auto 1.35rem;">
+        <div class="filter-bar">
+          <button type="button" class="filter-btn active" id="b-view-feed" data-t="bl_feed">Feed</button>
+          <button type="button" class="filter-btn" id="b-view-grid" data-t="bl_grid">Grid</button>
+        </div>
+        <div class="search-box">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" id="b-search" class="search-input" data-tp="bl_search_ph" placeholder="Search blog posts…" />
+        </div>
+      </div>
+
+      <div class="fb-feed" id="b-feed">
+        <div id="b-admin-slot" style="display:contents;"></div>
+        
+        <article class="fb-card" data-post-id="nepdate-patro" data-post-title="NepDate Patro: A Comprehensive Nepali Calendar" data-search="nepdate patro: a comprehensive nepali calendar नेपडेट पात्रो: वेब र एन्ड्रोइडका लागि नेपाली पात्रो a fast, clean, and ad-free bikram sambat calendar spanning web and android — exploring bs astronomy, panchang limbs, and offline conversion. वेब र एन्ड्रोइडका लागि छिटो, सफा र विज्ञापन-मुक्त बिक्रम सम्बत् पात्रो — मिति रूपान्तरण, पञ्चाङ्ग र अफलाइन प्रविधिको विस्तृत अध्ययन। 2024-09-01">
+          <div class="fb-head">
+            <img class="fb-avatar" src="../assets/img/prlab/avatar.jpg" alt="PR Chapagain" />
+            <div class="fb-head-meta">
+              <div class="fb-author-line"><strong>PR Chapagain</strong></div>
+              <div class="fb-sub-line">
+                <span>2024-09-01</span>
+                <span>·</span>
+                <span>6 min</span>
+                <span>·</span>
+                <span class="kind-badge project" data-t="kind_project">Blog Post</span>
+              </div>
+            </div>
+            <a href="./nepdate-patro/" class="fb-open-full" data-t="bl_open_full">Full Post →</a>
+          </div>
+          <div class="fb-body">
+            <h2 class="fb-title"><a href="./nepdate-patro/" data-ne="नेपडेट पात्रो: वेब र एन्ड्रोइडका लागि नेपाली पात्रो">NepDate Patro: A Comprehensive Nepali Calendar</a></h2>
+            <div class="fb-preview">
+              <p data-ne="वेब र एन्ड्रोइडका लागि छिटो, सफा र विज्ञापन-मुक्त बिक्रम सम्बत् पात्रो — मिति रूपान्तरण, पञ्चाङ्ग र अफलाइन प्रविधिको विस्तृत अध्ययन।">A fast, clean, and ad-free Bikram Sambat calendar spanning web and Android — exploring BS astronomy, Panchang limbs, and offline conversion.</p>
+            </div>
+            <div class="fb-full" hidden>
+              <p data-ne="१. शान्त र विज्ञापन-मुक्त नेपाली पात्रोको आवश्यकता आजकाल अधिकांश नेपाली पात्रो एप वा वेबसाइट खोल्दा आजको मिति खोज्नै कठिन हुन्छ—पप-अप विज्ञापन, चम्किने ब्यानर र अनावश्यक समाचारले मुख्य स्क्रिन भरिएको हुन्छ। जबकि पात्रो हरेक दिन प्रयोग गरिने सरल साधन हो: चाडपर्व हेर्न, बिक्रम सम्बत् (BS) र ईस्वी सम्बत् (AD) मिति रूपान्तरण गर्न, वा सूर्योदय र तिथिको समय जान्न। नेपडेट पात्रो (NepDate Patro) यही असहजताको सरल समाधानका रूपमा जन्मियो—वेब र एन्ड्रोइड दुवैमा छिटो, सटीक र पूर्ण रूपमा विज्ञापन-मुक्त नेपाली पात्रो अनुभव। “पात्रो बिहानको उज्यालोमा भित्ते पात्रो हेरेजस्तै शान्त, तत्काल खुल्ने र भरपर्दो हुनुपर्छ।” २. बिक्रम सम्बत् कसरी काम गर्छ? ईस्वी सम्बत् (AD) का महिनाहरू प्रायः निश्चित दिनका हुन्छन्, तर नेपाली बिक्रम सम्ब">In This Deep Dive Why Nepal Needed a Calmer, Ad-Free Calendar How Bikram Sambat Actually Works (And Why Conversion Is Hard) Inside the Five Limbs of Panchang The UTC+5:45 Time Zone &amp;amp; Astronomical Reference Engineering for Speed: Lookup Tables, Offline Mode &amp;amp; Android Festivals, Tithis &amp;amp; Regional Observances Design Principles &amp;amp; What Comes Next 1. Why Nepal Needed a Calmer, Ad-Free Calendar Open almost any popular Nepali calendar app or website today and the actual date is often buried beneath pop-up banners, flashing astrologer ads, clickbait headlines, and bloated tracking scripts. Yet a calendar is one of the most utilitarian tools a person opens every single day: checking a festival date, verif…</p>
+              <a href="./nepdate-patro/" class="fb-read-more-link" data-t="bl_read">Read Blog Post →</a>
+            </div>
+            <button type="button" class="fb-seemore" data-t="bl_see_more">See more</button>
+          </div>
+          <a href="./nepdate-patro/" class="fb-media">
+            <img src="../assets/img/thumbs/nepdate-patro.jpg" alt="NepDate Patro: A Comprehensive Nepali Calendar" loading="lazy" />
+          </a>
+          <div class="fb-eng-host"></div>
+        </article>
+        <article class="fb-card" data-post-id="cv-maker" data-post-title="CV Maker: Privacy-First Browser Resume Builder" data-search="cv maker: privacy-first browser resume builder सीभी मेकर: ब्राउजरमै सुरक्षित बायोडाटा बनाउने उपकरण how pure html, css, and localstorage replace paywalled cloud resume builders with instant live preview, json backups, and vector pdf export. कुनै खाता वा शुल्क बिना ब्राउजरमै सुरक्षित रूपमा व्यावसायिक बायोडाटा बनाउने, json ब्याकअप राख्ने र pdf डाउनलोड गर्ने विस्तृत गाइड। 2024-07-26">
+          <div class="fb-head">
+            <img class="fb-avatar" src="../assets/img/prlab/avatar.jpg" alt="PR Chapagain" />
+            <div class="fb-head-meta">
+              <div class="fb-author-line"><strong>PR Chapagain</strong></div>
+              <div class="fb-sub-line">
+                <span>2024-07-26</span>
+                <span>·</span>
+                <span>4 min</span>
+                <span>·</span>
+                <span class="kind-badge project" data-t="kind_project">Blog Post</span>
+              </div>
+            </div>
+            <a href="./cv-maker/" class="fb-open-full" data-t="bl_open_full">Full Post →</a>
+          </div>
+          <div class="fb-body">
+            <h2 class="fb-title"><a href="./cv-maker/" data-ne="सीभी मेकर: ब्राउजरमै सुरक्षित बायोडाटा बनाउने उपकरण">CV Maker: Privacy-First Browser Resume Builder</a></h2>
+            <div class="fb-preview">
+              <p data-ne="कुनै खाता वा शुल्क बिना ब्राउजरमै सुरक्षित रूपमा व्यावसायिक बायोडाटा बनाउने, JSON ब्याकअप राख्ने र PDF डाउनलोड गर्ने विस्तृत गाइड।">How pure HTML, CSS, and localStorage replace paywalled cloud resume builders with instant live preview, JSON backups, and vector PDF export.</p>
+            </div>
+            <div class="fb-full" hidden>
+              <p data-ne="१. ‘निःशुल्क’ क्लाउड सीभी मेकरहरूको समस्या धेरै अनलाइन बायोडाटा वेबसाइटमा ४५ मिनेट लगाएर विवरण भरेपछि Download PDF थिच्दा खाता खोल्न वा शुल्क तिर्न भनिन्छ। अझ तपाईंको फोन नम्बर, ठेगाना र अनुभव तेस्रो पक्षको सर्भरमा भण्डारण हुन्छ। सीभी मेकर ( cv-maker ) पूर्ण रूपमा ब्राउजरमै (HTML, CSS, JavaScript) चल्छ—कुनै लगइन छैन, कुनै वाटरमार्क छैन, र तपाईंको व्यक्तिगत डेटा कहिल्यै बाहिर सर्भरमा अपलोड हुँदैन। “तपाईंको बायोडाटामा तपाईंको सम्पूर्ण व्यक्तिगत इतिहास हुन्छ। एउटा सफा PDF डाउनलोड गर्न गोपनीयता गुमाउन वा मासिक शुल्क तिर्न पर्दैन।” २. गोपनीयता-पहिलो आर्किटेक्चर अटो-सेभ ( localStorage ): लेख्दै गर्दा सबै विवरण ब्राउजरमै सुरक्षित रहन्छन्। JSON ब्याकअप: आफ्नो सीभीलाई सानो .json फाइलमा सेभ गरेर मोबाइल, ल्यापटप वा अर्को ">In This Deep Dive The Problem With “Free” Cloud Resume Builders Privacy-First Architecture: Browser Storage &amp;amp; JSON Backups Choosing the Right Template: Modern, Executive, Minimal &amp;amp; Banner ATS Readability vs Visual Design Balance Vector PDF vs Raster PNG Export Explained Practical CV Checklist for Nepali &amp;amp; Global Applicants 1. The Problem With “Free” Cloud Resume Builders Anyone who has searched for a “free CV maker” knows the familiar trap: spend 45 minutes carefully typing your education, job history, skills, and references—only to hit Download PDF and run straight into a mandatory account sign-up wall, blurred preview, or recurring subscription fee. Worse, those platforms upload sensitive personal…</p>
+              <a href="./cv-maker/" class="fb-read-more-link" data-t="bl_read">Read Blog Post →</a>
+            </div>
+            <button type="button" class="fb-seemore" data-t="bl_see_more">See more</button>
+          </div>
+          <a href="./cv-maker/" class="fb-media">
+            <img src="../assets/img/thumbs/cv-maker.jpg" alt="CV Maker: Privacy-First Browser Resume Builder" loading="lazy" />
+          </a>
+          <div class="fb-eng-host"></div>
+        </article>
+        <article class="fb-card" data-post-id="merobaja-pro-vst" data-post-title="MeroBaja Pro VST: Eastern Virtual Instruments" data-search="merobaja pro vst: eastern virtual instruments मेरोबाजा प्रो vst: हिमाली र पूर्वीय बाजाको संग्रह bringing traditional himalayan and eastern instruments — madal, bansuri, sarangi, and drones — into modern macos and windows studios. मादल, बाँसुरी, सारङ्गी र पूर्वीय वाद्ययन्त्रहरूलाई आधुनिक macos र windows संगीत स्टुडियोमा ल्याउने विस्तृत लेख। 2024-02-04">
+          <div class="fb-head">
+            <img class="fb-avatar" src="../assets/img/prlab/avatar.jpg" alt="PR Chapagain" />
+            <div class="fb-head-meta">
+              <div class="fb-author-line"><strong>PR Chapagain</strong></div>
+              <div class="fb-sub-line">
+                <span>2024-02-04</span>
+                <span>·</span>
+                <span>4 min</span>
+                <span>·</span>
+                <span class="kind-badge project" data-t="kind_project">Blog Post</span>
+              </div>
+            </div>
+            <a href="./merobaja-pro-vst/" class="fb-open-full" data-t="bl_open_full">Full Post →</a>
+          </div>
+          <div class="fb-body">
+            <h2 class="fb-title"><a href="./merobaja-pro-vst/" data-ne="मेरोबाजा प्रो VST: हिमाली र पूर्वीय बाजाको संग्रह">MeroBaja Pro VST: Eastern Virtual Instruments</a></h2>
+            <div class="fb-preview">
+              <p data-ne="मादल, बाँसुरी, सारङ्गी र पूर्वीय वाद्ययन्त्रहरूलाई आधुनिक macOS र Windows संगीत स्टुडियोमा ल्याउने विस्तृत लेख।">Bringing traditional Himalayan and Eastern instruments — Madal, Bansuri, Sarangi, and drones — into modern macOS and Windows studios.</p>
+            </div>
+            <div class="fb-full" hidden>
+              <p data-ne="१. विश्व संगीत सफ्टवेयरमा हिमाली बाजाको अभाव आधुनिक संगीत उत्पादन सफ्टवेयरमा पियानो, गितार र अर्केस्ट्राका हजारौँ ध्वनि पाइन्छन्, तर प्रामाणिक नेपाली र हिमाली लोक बाजाहरू विरलै भेटिन्छन्। मेरोबाजा प्रो VST ( merobaja ) ले यही कमीलाई पूर्ति गर्दै macOS र Windows दुवैका लागि नेपाली र पूर्वीय वाद्ययन्त्रहरू उपलब्ध गराउँछ। “जब परम्परागत बाजा आधुनिक स्टुडियोमा सहजै उपलब्ध हुन्छ, संस्कृति संग्रहालयमा सीमित रहँदैन — यो आजको जीवन्त संगीत बन्छ।” २. हिमाली र पूर्वीय ध्वनि संरचना भूमिका परम्परागत बाजा मुख्य विशेषता प्रयोग सुझाव ताल र लय मादल, ढोलक, तबला, खैँजडी खरीको सुर र हातको गतिशीलता गितार वा बेससँगै हल्का स्विङ राखेर बजाउनुहोस्। धुन र श्वास बाँसुरी मधुर श्वास र मिन्ड (ग्लाइड) एक्लै कोमल धुन र कल-एन्ड-रेस्पोन्समा उत्त">In This Deep Dive The Representation Gap in Global Music Software Anatomy of the Himalayan &amp;amp; Eastern Instrument Palette Microtones, Meend &amp;amp; Expressive Articulation Beyond 12-TET Packaging Plugins Across macOS &amp;amp; Windows Arrangement Recipes for Folk, Film &amp;amp; Lo-Fi Fusion Digital Instruments as Living Cultural Archives 1. The Representation Gap in Global Music Software Install almost any commercial music production suite and you instantly gain dozens of pristine orchestral strings, grand pianos, brass sections, and vintage analog synths—yet virtually zero authentic Nepali or Himalayan folk instruments. Composers scoring a mountain documentary, modern folk-pop track, or indie film often end up forced…</p>
+              <a href="./merobaja-pro-vst/" class="fb-read-more-link" data-t="bl_read">Read Blog Post →</a>
+            </div>
+            <button type="button" class="fb-seemore" data-t="bl_see_more">See more</button>
+          </div>
+          <a href="./merobaja-pro-vst/" class="fb-media">
+            <img src="../assets/img/thumbs/merobaja-pro.jpg" alt="MeroBaja Pro VST: Eastern Virtual Instruments" loading="lazy" />
+          </a>
+          <div class="fb-eng-host"></div>
+        </article>
+        <article class="fb-card" data-post-id="madalvst-by-pk" data-post-title="Nepali Madal VST: Digitizing the National Drum" data-search="nepali madal vst: digitizing the national drum नेपाली मादल vst: राष्ट्रिय बाजाको डिजिटल रूप acoustic anatomy of the madal, traditional folk rhythms (jhyaure, keherwa, dadra, selo, maruni), velocity sampling, and daw mixing tips. मादलको बनोट, झ्याउरे–कहरवा–दादरा–सेलो–मारुनी ताल, राउन्ड-रोबिन स्याम्प्लिङ र स्टुडियो मिक्सिङको पूर्ण अध्ययन। 2024-02-03">
+          <div class="fb-head">
+            <img class="fb-avatar" src="../assets/img/prlab/avatar.jpg" alt="PR Chapagain" />
+            <div class="fb-head-meta">
+              <div class="fb-author-line"><strong>PR Chapagain</strong></div>
+              <div class="fb-sub-line">
+                <span>2024-02-03</span>
+                <span>·</span>
+                <span>6 min</span>
+                <span>·</span>
+                <span class="kind-badge project" data-t="kind_project">Blog Post</span>
+              </div>
+            </div>
+            <a href="./madalvst-by-pk/" class="fb-open-full" data-t="bl_open_full">Full Post →</a>
+          </div>
+          <div class="fb-body">
+            <h2 class="fb-title"><a href="./madalvst-by-pk/" data-ne="नेपाली मादल VST: राष्ट्रिय बाजाको डिजिटल रूप">Nepali Madal VST: Digitizing the National Drum</a></h2>
+            <div class="fb-preview">
+              <p data-ne="मादलको बनोट, झ्याउरे–कहरवा–दादरा–सेलो–मारुनी ताल, राउन्ड-रोबिन स्याम्प्लिङ र स्टुडियो मिक्सिङको पूर्ण अध्ययन।">Acoustic anatomy of the Madal, traditional folk rhythms (Jhyaure, Keherwa, Dadra, Selo, Maruni), velocity sampling, and DAW mixing tips.</p>
+            </div>
+            <div class="fb-full" hidden>
+              <p data-ne="१. नेपाली लोक संगीतको धड्कन: मादल दोहोरी साँझ, असारे भाका, विवाह वा देउसी–भैलो— मादल नेपाली संगीतको मूल पहिचान हो। तर सामान्य घर वा कोठाको स्टुडियोमा असली मादल सफासँग रेकर्ड गर्न कठिन हुन्छ। यही समस्या समाधान गर्न र नेपालको राष्ट्रिय बाजाको मौलिक ध्वनि आधुनिक DAW (FL Studio, Ableton, Logic Pro) मा सुरक्षित राख्न नेपाली मादल VST ( advancedmadal ) निर्माण गरिएको हो। “डिजिटल लोक बाजा त्यतिबेला मात्र जीवन्त सुनिन्छ जब हरेक प्रहारमा औँलाको दबाब र काठको प्राकृतिक गुञ्जनको सूक्ष्म फरक कायम रहन्छ।” २. मादलको ध्वनि संरचना खमार वा उत्तिसको काठ: बीचमा फराकिलो र दुई छेउमा साँघुरो भित्री खोक्रोले ९०–१८० Hz को न्यानो गहिराइ दिन्छ। दायाँ र बायाँ पुर्दा: सानो दायाँ भागले तीखो, स्पष्ट र गुञ्जयमान बोल निकाल्छ भने ठूलो बायाँ भागल">In This Deep Dive Why the Madal Is the Heartbeat of Nepali Folk Music Acoustic Anatomy: Wood, Parchment, and Khari Paste Core Folk Rhythms &amp;amp; Traditional Bol Notation Capturing Realism: Velocity Layers &amp;amp; Round-Robin Sampling Inside the VST3 / AU Plugin Architecture Mixing a Virtual Madal Inside Modern DAWs Play It Right Now in Your Browser 1. Why the Madal Is the Heartbeat of Nepali Folk Music From hilltop Dohori evenings and monsoon Asare songs to wedding processions and festival Deusi-Bhailo , the Madal (मादल) anchors Nepali musical identity. Unlike uniform studio drum kits, a hand-crafted Madal breathes with organic pitch glides, subtle skin slap, and warm hollow-body resonance. Yet for independent Ne…</p>
+              <a href="./madalvst-by-pk/" class="fb-read-more-link" data-t="bl_read">Read Blog Post →</a>
+            </div>
+            <button type="button" class="fb-seemore" data-t="bl_see_more">See more</button>
+          </div>
+          <a href="./madalvst-by-pk/" class="fb-media">
+            <img src="../assets/img/thumbs/madal-vst.jpg" alt="Nepali Madal VST: Digitizing the National Drum" loading="lazy" />
+          </a>
+          <div class="fb-eng-host"></div>
+        </article>
+        <article class="fb-card" data-post-id="fm-player" data-post-title="MeroTube &amp; Nepali FM Radio Player" data-search="merotube &amp; nepali fm radio player मेरोट्युब र नेपाली एफएम रेडियो प्लेयर how hls (.m3u8) adaptive streaming and video.js connect the global nepali diaspora to live television, movies, and radio from any browser. hls स्ट्रिमिङ र video.js प्रविधिबाट विश्वभरिका नेपालीहरूलाई प्रत्यक्ष टिभी, चलचित्र र एफएम रेडियोसँग जोड्ने अनुभव। 2023-11-02">
+          <div class="fb-head">
+            <img class="fb-avatar" src="../assets/img/prlab/avatar.jpg" alt="PR Chapagain" />
+            <div class="fb-head-meta">
+              <div class="fb-author-line"><strong>PR Chapagain</strong></div>
+              <div class="fb-sub-line">
+                <span>2023-11-02</span>
+                <span>·</span>
+                <span>4 min</span>
+                <span>·</span>
+                <span class="kind-badge project" data-t="kind_project">Blog Post</span>
+              </div>
+            </div>
+            <a href="./fm-player/" class="fb-open-full" data-t="bl_open_full">Full Post →</a>
+          </div>
+          <div class="fb-body">
+            <h2 class="fb-title"><a href="./fm-player/" data-ne="मेरोट्युब र नेपाली एफएम रेडियो प्लेयर">MeroTube &amp; Nepali FM Radio Player</a></h2>
+            <div class="fb-preview">
+              <p data-ne="HLS स्ट्रिमिङ र Video.js प्रविधिबाट विश्वभरिका नेपालीहरूलाई प्रत्यक्ष टिभी, चलचित्र र एफएम रेडियोसँग जोड्ने अनुभव।">How HLS (.m3u8) adaptive streaming and Video.js connect the global Nepali diaspora to live television, movies, and radio from any browser.</p>
+            </div>
+            <div class="fb-full" hidden>
+              <p data-ne="१. प्रवासमा नेपाली रेडियो र टिभीको महत्त्व घरबाट हजारौँ किलोमिटर टाढा काम वा अध्ययन गरिरहेका लाखौँ नेपालीका लागि आफ्नै भाषाको समाचार र लोकगीत सुन्ने क्षण भावनात्मक रूपमा घरसँग जोडिने पुल हो। मेरोट्युब र नेपाली एफएम प्लेयर ( merotube ) को लक्ष्य सरल छ: कुनै एप इन्स्टल नगरी मोबाइल वा डेस्कटप ब्राउजरबाटै सिधै नेपाली टिभी, चलचित्र र एफएम सुन्न–हेर्न मिल्ने । “बेलुका खाना बनाउँदा ब्राउजरमै नेपाली रेडियोको परिचित आवाज बज्दा दूरी एकै क्षणमा छोटिन्छ।” २. ब्राउजर स्ट्रिमिङ (HLS .m3u8) कसरी काम गर्छ? तह (Layer) काम श्रोता/दर्शकलाई फाइदा मास्टर प्लेलिस्ट ( .m3u8 ) उपलब्ध क्वालिटी सूची (360p, 720p, अडियो) कमजोर नेटवर्कमा पनि नअड्किने गरी गुणस्तर स्वतः समायोजन हुन्छ। सानो खण्ड (Segments) प्रत्यक्ष प्रसारणलाई २–६ सेकेन्डका ट">In This Deep Dive Why Live Radio &amp;amp; TV Still Matter to the Nepali Diaspora How Browser Streaming Works: HLS (.m3u8) &amp;amp; Adaptive Bitrate Inside MeroTube’s HTML5 &amp;amp; Video.js Architecture Real-World Stream Reliability: CORS, Mobile Audio &amp;amp; Fallbacks Designing a Calm, One-Tap Channel Experience Try MeroTube &amp;amp; Inspect the Code 1. Why Live Radio &amp;amp; TV Still Matter to the Nepali Diaspora For millions of Nepalis living, studying, or working far from home, a familiar voice reading morning news or playing evening Lok Dohori does more than pass time—it compresses distance. Long before social video feeds dominated smartphones, rural hill homes gathered around battery-powered radios for the news chime an…</p>
+              <a href="./fm-player/" class="fb-read-more-link" data-t="bl_read">Read Blog Post →</a>
+            </div>
+            <button type="button" class="fb-seemore" data-t="bl_see_more">See more</button>
+          </div>
+          <a href="./fm-player/" class="fb-media">
+            <img src="../assets/img/thumbs/fm-player.jpg" alt="MeroTube &amp; Nepali FM Radio Player" loading="lazy" />
+          </a>
+          <div class="fb-eng-host"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <strong style="font-family:var(--font-display);color:var(--text);">PR Chapagain <span style="color:var(--gold);" data-t="brand_sub">Labs</span></strong>
+          <span style="margin-left:0.65rem;" data-t="footer_tagline">A world of digital experiments.</span>
+        </div>
+        <div class="footer-links">
+          <a href="../blog/" data-t="nav_blog">Blog</a>
+          <a href="../writings/" data-t="nav_writings">Sahitya</a>
+          <a href="../lab/" data-t="nav_lab">Lab</a>
+          <a href="../projects/" data-t="nav_projects">Projects</a>
+          <a href="../madal/" data-t="nav_madal">Madal Room</a>
+          <a href="../about/" data-t="nav_about">About</a>
+          <a href="../contact/" data-t="nav_contact">Contact</a>
+          <a href="../hisabkitab/privacy.html" data-t="footer_privacy">HisabKitab Privacy</a>
+          <a href="../admin/" data-t="footer_admin">Admin</a>
+        </div>
+      </div>
+      <div class="footer-meta-row">
+        <span>© 2026 PR Chapagain · prchapagain.com.np</span>
+        <div class="footer-socials" aria-label="Social profiles">
+          <a class="footer-social-btn" href="https://github.com/prchapagain" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+          </a>
+          <a class="footer-social-btn" href="https://www.facebook.com/prchapagain/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8.2h2.76l.41-3.2H13.5V8.55c0-.93.26-1.56 1.59-1.56h1.7V4.12a22.7 22.7 0 0 0-2.48-.13c-2.45 0-4.13 1.5-4.13 4.25v2.36H7.4v3.2h2.78V22h3.32Z"/></svg>
+          </a>
+          <a class="footer-social-btn" href="https://www.instagram.com/prchapagain_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a class="footer-social-btn" href="https://t.me/prchapagain" target="_blank" rel="noopener noreferrer" aria-label="Telegram" title="Telegram">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+          </a>
+          <a class="footer-social-btn" href="https://wa.me/9779817417650" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 0 1-12.5 7.3L3 20l1.2-5.3A8.4 8.4 0 1 1 21 11.5Z"/></svg>
+          </a>
+          <a class="footer-social-btn" href="mailto:pharshucg@gmail.com" aria-label="Email" title="Email">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="mobile-dock" aria-label="Mobile realms">
+    <a class="dock-item " href="../"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg><span data-t="dock_home">Home</span></a><a class="dock-item active" href="../blog/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg><span data-t="dock_blog">Blog</span></a><a class="dock-item " href="../writings/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span data-t="dock_writings">Sahitya</span></a><a class="dock-item " href="../lab/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/></svg><span data-t="dock_lab">Lab</span></a><a class="dock-item " href="../projects/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg><span data-t="dock_vault">Projects</span></a>
+  </nav>
+
+  <div class="cmd-backdrop" id="cmd-backdrop" role="dialog" aria-modal="true" aria-label="Warp Drive Search">
+    <div class="cmd-dialog">
+      <div class="cmd-input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--gold);"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="cmd-input" data-tp="cmd_ph" placeholder="Search realms, tools, projects, stories, or poems…" autocomplete="off" />
+        <span class="kbd">ESC</span>
+      </div>
+      <div class="cmd-results" id="cmd-results"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="../assets/js/posts-data.js"></script>
+  <script src="../assets/js/nepali-tools.js"></script>
+  <script src="../assets/js/audio-engine.js"></script>
+  <script src="../assets/js/i18n.js"></script>
+  <script src="../assets/js/feed-engine.js"></script>
+  <script src="../assets/js/analytics.js"></script>
+  <script src="../assets/js/universe.js"></script>
+  <script>
+  document.addEventListener("DOMContentLoaded", async () => {
+    const U = window.PR_UNIVERSE;
+    const F = window.PR_FEED;
+    const feed = document.getElementById("b-feed");
+    const adminSlot = document.getElementById("b-admin-slot");
+    const btnFeed = document.getElementById("b-view-feed");
+    const btnGrid = document.getElementById("b-view-grid");
+
+    // Mount Like / Comment / Share / SVG icons on every built-in blog card
+    feed.querySelectorAll(".fb-card[data-post-id]").forEach((card) => {
+      const id = card.dataset.postId;
+      const title = card.dataset.postTitle;
+      const url = new URL("./" + id + "/", window.location.href).href;
+      if (F) F.mountEngagement(card.querySelector(".fb-eng-host"), { postId: id, title, url, startOpen: false });
+
+      const seeBtn = card.querySelector(".fb-seemore");
+      const prev = card.querySelector(".fb-preview");
+      const full = card.querySelector(".fb-full");
+      if (seeBtn && prev && full) {
+        const syncLbl = () => { seeBtn.textContent = U.t(full.hidden ? "bl_see_more" : "bl_see_less"); };
+        seeBtn.addEventListener("click", () => {
+          const open = full.hidden;
+          full.hidden = !open;
+          prev.hidden = open;
+          syncLbl();
+        });
+        window.addEventListener("prlabs:langchange", syncLbl);
+      }
+    });
+
+    // Inject dynamic posts published via /admin/
+    if (F && adminSlot) {
+      const renderDynamic = async () => {
+        adminSlot.innerHTML = "";
+        const posts = await F.loadPublishedFeedPosts();
+        posts.filter(p => p.kind === "feed" || p.kind === "project" || !p.kind).forEach((p) => {
+          adminSlot.appendChild(F.renderAdminFeedCard(p, "../"));
+        });
+      };
+      await renderDynamic();
+      window.addEventListener("prlabs:postschange", renderDynamic);
+      window.addEventListener("prlabs:langchange", renderDynamic);
+    }
+
+    // Feed vs Grid view toggle
+    const setMode = (grid) => {
+      feed.classList.toggle("fb-grid-mode", grid);
+      btnFeed?.classList.toggle("active", !grid);
+      btnGrid?.classList.toggle("active", grid);
+    };
+    btnFeed?.addEventListener("click", () => setMode(false));
+    btnGrid?.addEventListener("click", () => setMode(true));
+
+    // Live search across built-in & admin posts
+    document.getElementById("b-search")?.addEventListener("input", (e) => {
+      const q = e.target.value.trim().toLowerCase();
+      feed.querySelectorAll(".fb-card").forEach((c) => {
+        c.style.display = (!q || (c.dataset.search || "").includes(q)) ? "" : "none";
+      });
+    });
+  });
+  </script>
+</body>
+</html>

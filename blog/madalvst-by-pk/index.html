@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Nepali Madal VST: Digitizing the National Drum | PR Chapagain Labs</title>
+  <meta name="description" content="Acoustic anatomy of the Madal, traditional folk rhythms (Jhyaure, Keherwa, Dadra, Selo, Maruni), velocity sampling, and DAW mixing tips." />
+  <meta name="keywords" content="Nepali Madal VST: Digitizing the National Drum, नेपाली मादल VST: राष्ट्रिय बाजाको डिजिटल रूप, PR Chapagain, project, Nepali literature, PR Chapagain Labs" />
+  <meta name="author" content="PR Chapagain" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://prchapagain.com.np/blog/madalvst-by-pk/" />
+  <link rel="alternate" hreflang="en" href="https://prchapagain.com.np/blog/madalvst-by-pk/" />
+  <link rel="alternate" hreflang="ne" href="https://prchapagain.com.np/blog/madalvst-by-pk/" />
+  <link rel="alternate" hreflang="x-default" href="https://prchapagain.com.np/blog/madalvst-by-pk/" />
+  <meta name="theme-color" content="#05070b" />
+  <link rel="icon" href="../../favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta property="og:site_name" content="PR Chapagain Labs" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ne_NP" />
+  <meta property="og:url" content="https://prchapagain.com.np/blog/madalvst-by-pk/" />
+  <meta property="og:title" content="Nepali Madal VST: Digitizing the National Drum | PR Chapagain Labs" />
+  <meta property="og:description" content="Acoustic anatomy of the Madal, traditional folk rhythms (Jhyaure, Keherwa, Dadra, Selo, Maruni), velocity sampling, and DAW mixing tips." />
+  <meta property="og:image" content="https://prchapagain.com.np/assets/img/thumbs/madal-vst.jpg" />
+  <meta property="og:image:secure_url" content="https://prchapagain.com.np/assets/img/thumbs/madal-vst.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Nepali Madal VST: Digitizing the National Drum | PR Chapagain Labs" />
+  <meta property="article:published_time" content="2024-02-03" /><meta property="article:author" content="PR Chapagain" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://prchapagain.com.np/blog/madalvst-by-pk/" />
+  <meta name="twitter:title" content="Nepali Madal VST: Digitizing the National Drum | PR Chapagain Labs" />
+  <meta name="twitter:description" content="Acoustic anatomy of the Madal, traditional folk rhythms (Jhyaure, Keherwa, Dadra, Selo, Maruni), velocity sampling, and DAW mixing tips." />
+  <meta name="twitter:image" content="https://prchapagain.com.np/assets/img/thumbs/madal-vst.jpg" />
+  <meta name="twitter:image:alt" content="Nepali Madal VST: Digitizing the National Drum | PR Chapagain Labs" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/css/universe.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://prchapagain.com.np/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://prchapagain.com.np/blog/"},{"@type":"ListItem","position":3,"name":"Nepali Madal VST: Digitizing the National Drum","item":"https://prchapagain.com.np/blog/madalvst-by-pk/"}]},{"@type":"BlogPosting","headline":"Nepali Madal VST: Digitizing the National Drum","description":"Acoustic anatomy of the Madal, traditional folk rhythms (Jhyaure, Keherwa, Dadra, Selo, Maruni), velocity sampling, and DAW mixing tips.","image":"https://prchapagain.com.np/assets/img/thumbs/madal-vst.jpg","datePublished":"2024-02-03","dateModified":"2024-02-03","author":{"@id":"https://prchapagain.com.np/#person"},"publisher":{"@id":"https://prchapagain.com.np/#person"},"inLanguage":["en","ne"],"mainEntityOfPage":"https://prchapagain.com.np/blog/madalvst-by-pk/","articleSection":"Blog","wordCount":998,"timeRequired":"PT6M"}]}</script>
+  
+</head>
+<body class="post-page">
+  <canvas id="cosmos-canvas" aria-hidden="true"></canvas>
+  <div id="warp-curtain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a href="../../" class="brand" aria-label="PR Chapagain Labs Home">
+      <span class="brand-orb" aria-hidden="true">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/><circle cx="17" cy="7" r="1.4" fill="currentColor" stroke="none"/></svg>
+      </span>
+      <span>PR Chapagain <span style="color:var(--gold);font-weight:500;" data-t="brand_sub">Labs</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary realms">
+      <a class="nav-link "  href="../../" data-t="nav_home">Home</a><a class="nav-link active" aria-current="page" href="../../blog/" data-t="nav_blog">Blog</a><a class="nav-link "  href="../../writings/" data-t="nav_writings">Sahitya</a><a class="nav-link "  href="../../lab/" data-t="nav_lab">Lab</a><a class="nav-link "  href="../../projects/" data-t="nav_projects">Projects</a><a class="nav-link "  href="../../about/" data-t="nav_about">About</a><a class="nav-link "  href="../../contact/" data-t="nav_contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button type="button" class="icon-btn" data-ambient-btn aria-label="Toggle ambient Himalayan sound" title="Ambient Soundscape">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      </button>
+      <button type="button" class="icon-btn cmd-trigger" id="cmd-trigger" aria-label="Warp Drive Search">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <span class="cmd-label" data-t="warp_label">Warp</span>
+        <span class="kbd">⌘K</span>
+      </button>
+      <button type="button" class="icon-btn" id="lang-toggle" aria-label="Switch language between English and Nepali">ने</button>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch theme"></button>
+    </div>
+  </header>
+
+  <main class="page-enter">
+    
+      <div id="reading-progress" aria-hidden="true"></div>
+      <section class="post-hero">
+        <img class="post-hero-img" src="../../assets/img/thumbs/madal-vst.jpg" alt="Nepali Madal VST: Digitizing the National Drum" />
+        <div class="post-hero-grad"></div>
+        <div class="container post-hero-inner">
+          <a href="../" class="mono" style="font-size:0.76rem;color:var(--gold-bright);letter-spacing:0.1em;text-transform:uppercase;" data-t="bl_back">← Back to Blog</a>
+          <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.65rem;margin-top:0.85rem;">
+            <span class="kind-badge project" data-t="kind_project">Project Essay</span>
+            <span class="mono" style="font-size:0.76rem;color:rgba(244,246,250,0.82);">2024-02-03 · 6 min · 998 words</span>
+          </div>
+          <h1 class="post-title" data-ne="नेपाली मादल VST: राष्ट्रिय बाजाको डिजिटल रूप">Nepali Madal VST: Digitizing the National Drum</h1>
+        </div>
+      </section>
+
+      <div class="post-layout">
+        <div class="post-tool-dock" role="toolbar" aria-label="Reading controls">
+          <div class="tool-seg" role="group" aria-label="Reading theme">
+            <button type="button" class="tool-pill active" data-rtheme="dark" data-t="rd_dark">Dark</button>
+            <button type="button" class="tool-pill" data-rtheme="sepia" data-t="rd_sepia">Sepia</button>
+            <button type="button" class="tool-pill" data-rtheme="paper" data-t="rd_paper">Paper</button>
+          </div>
+          <div class="tool-group">
+            <button type="button" class="tool-pill" id="fs-down" aria-label="Decrease font size">A-</button>
+            <button type="button" class="tool-pill" id="fs-up" aria-label="Increase font size">A+</button>
+            <button type="button" class="tool-pill" id="focus-btn" data-t="rd_focus">Focus</button>
+            <button type="button" class="tool-pill" id="tts-btn" data-t="rd_listen">🔊 Listen</button>
+            <button type="button" class="tool-pill" data-ambient-btn data-tk-on="rd_amb_on" data-tk-off="rd_amb">♪ Ambient</button>
+            <button type="button" class="tool-pill" id="bm-btn">☆ Save</button>
+            <span class="post-rem-time" id="rem-time">6m left</span>
+          </div>
+        </div>
+
+        
+  <section class="madal-mini" id="madal-mini" aria-label="Interactive Virtual Madal">
+    <div class="madal-mini-head">
+      <div>
+        <span class="eyebrow" style="margin:0;" data-t="mm_kicker">Play Live Right Here</span>
+        <h3 data-t="mm_title">Interactive Virtual Madal</h3>
+      </div>
+      <a href="../../madal/" class="btn btn-glass btn-sm" data-t="mm_full">Open Full 16-Step Studio →</a>
+    </div>
+    <div class="madal-mini-pads">
+      <button type="button" class="madal-mini-pad" data-mstroke="ghin"><span class="glyph">घिं</span><strong data-t="pad_ghin">Ghin (Bass)</strong><small>A</small></button>
+      <button type="button" class="madal-mini-pad" data-mstroke="dhin"><span class="glyph">धीं</span><strong data-t="pad_dhin">Dhin (Deep)</strong><small>S</small></button>
+      <button type="button" class="madal-mini-pad" data-mstroke="dha"><span class="glyph">धा</span><strong data-t="pad_dha">Dha (Full)</strong><small>D</small></button>
+      <button type="button" class="madal-mini-pad" data-mstroke="ta"><span class="glyph">ता</span><strong data-t="pad_ta">Ta (Crisp)</strong><small>F</small></button>
+      <button type="button" class="madal-mini-pad" data-mstroke="na"><span class="glyph">ना</span><strong data-t="pad_na">Na (Soft)</strong><small>J</small></button>
+      <button type="button" class="madal-mini-pad" data-mstroke="kha"><span class="glyph">ख</span><strong data-t="pad_kha">Kha (Slap)</strong><small>K</small></button>
+      <button type="button" class="madal-mini-pad" data-mstroke="tin"><span class="glyph">तिं</span><strong data-t="pad_tin">Tin (Bright)</strong><small>L</small></button>
+      <button type="button" class="madal-mini-pad" data-mstroke="tun"><span class="glyph">तुन</span><strong data-t="pad_tun">Tun (Ring)</strong><small>;</small></button>
+    </div>
+    <div class="madal-mini-controls">
+      <div class="madal-mini-loops">
+        <button type="button" class="madal-loop-btn" data-mloop="jhyaure" data-t="pr_jhyaure">Jhyaure 6/8</button>
+        <button type="button" class="madal-loop-btn" data-mloop="keherwa" data-t="pr_keherwa">Keherwa 4/4</button>
+        <button type="button" class="madal-loop-btn" data-mloop="dadra" data-t="pr_dadra">Dadra 3/4</button>
+        <button type="button" class="madal-loop-btn" data-mloop="selo" data-t="pr_selo">Tamang Selo</button>
+        <button type="button" class="madal-loop-btn" data-mloop="maruni" data-t="pr_maruni">Maruni</button>
+      </div>
+      <button type="button" class="btn btn-gold btn-sm" id="mm-stop-btn" data-t="md_stop" style="display:none;">Stop ■</button>
+    </div>
+  </section>
+
+        <article class="post-article " id="post-article">
+          <div data-lang-block="en"><nav class="article-toc" aria-label="Article contents">
+  <span class="article-toc-title">In This Deep Dive</span>
+  <ol>
+    <li><a href="#heartbeat">Why the Madal Is the Heartbeat of Nepali Folk Music</a></li>
+    <li><a href="#acoustics">Acoustic Anatomy: Wood, Parchment, and Khari Paste</a></li>
+    <li><a href="#rhythms">Core Folk Rhythms &amp; Traditional Bol Notation</a></li>
+    <li><a href="#sampling">Capturing Realism: Velocity Layers &amp; Round-Robin Sampling</a></li>
+    <li><a href="#plugin-eng">Inside the VST3 / AU Plugin Architecture</a></li>
+    <li><a href="#mixing">Mixing a Virtual Madal Inside Modern DAWs</a></li>
+    <li><a href="#try-browser">Play It Right Now in Your Browser</a></li>
+  </ol>
+</nav>
+
+<h2 id="heartbeat">1. Why the Madal Is the Heartbeat of Nepali Folk Music</h2>
+<p>From hilltop <em>Dohori</em> evenings and monsoon <em>Asare</em> songs to wedding processions and festival <em>Deusi-Bhailo</em>, the <strong>Madal (मादल)</strong> anchors Nepali musical identity. Unlike uniform studio drum kits, a hand-crafted Madal breathes with organic pitch glides, subtle skin slap, and warm hollow-body resonance.</p>
+
+<p>Yet for independent Nepali producers, composers, and diaspora musicians recording inside bedroom studios, capturing a real Madal cleanly is remarkably difficult. Low-end room modes muddle the bass head, condenser microphones bleed ambient traffic, and finding an experienced player on demand isn’t always possible. <strong>Nepali Madal VST</strong> (repository: <a href="https://github.com/prchapagain/advancedmadal" target="_blank" rel="noopener noreferrer">advancedmadal</a>) started with a preservation goal: make authentic, expressive Madal articulations playable inside any modern desktop DAW.</p>
+
+<blockquote>“A digital folk instrument fails the moment every hit sounds identical. The soul of the Madal lives in tiny variations of finger tension, wrist angle, and air moving through seasoned wood.”</blockquote>
+
+<h2 id="acoustics">2. Acoustic Anatomy: Wood, Parchment, and Khari Paste</h2>
+<p>To synthesize or sample a Madal convincingly, you have to understand why it sounds unlike a western tom, djembe, or tabla:</p>
+<ul>
+  <li><strong>Hollow Barrel Body (काठ):</strong> Traditionally carved from dense, resonant hardwoods such as <em>Khamari</em>, <em>Uttis</em>, or jackfruit (<em>Katahār</em>), wider in the center and slightly tapered at each end. The cavity acts as a Helmholtz-like resonator boosting fundamental warmth around 90–180 Hz.</li>
+  <li><strong>Dual Asymmetric Heads (दायाँ र बायाँ):</strong> The smaller right head (<em>dayāṅ</em> / treble) produces crisp, bright snaps and ringing melodic tones; the larger left head (<em>bayāṅ</em> / bass) delivers the deep earthy pulse that carries folk grooves.</li>
+  <li><strong>The Khari Paste (खरी):</strong> A black circular tuning mass made traditionally from iron filings, rice paste, and soot applied cleanly to the center of both heads. Unlike uniform drum skins, this central mass concentrates harmonic overtones into near-harmonic ratios—giving the Madal its singing pitch rather than pure atonal noise.</li>
+  <li><strong>Leather Strapping (तुना):</strong> Tensioned hide straps criss-cross the barrel horizontally, letting players fine-tune pitch by shifting tension before performances.</li>
+</ul>
+
+<h2 id="rhythms">3. Core Folk Rhythms &amp; Traditional Bol Notation</h2>
+<p>Nepali percussionists learn and communicate patterns vocally through <strong>bols</strong> (syllabic drum mnemonics). Programming a virtual Madal feels authentic only when the groove respects natural accents and slight human swing—not rigid robotic quantization:</p>
+
+<div class="article-table-wrap">
+  <table class="article-table">
+    <thead>
+      <tr>
+        <th>Rhythm (ताल)</th>
+        <th>Meter / Feel</th>
+        <th>Typical Tempo</th>
+        <th>Representative Bol Pattern</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Jhyaure (झ्याउरे)</strong></td>
+        <td>6/8 · Lillting folk bounce</td>
+        <td>112 – 132 BPM</td>
+        <td><em>Ghin – Ta – Dhin | Na – Kha – Ta</em></td>
+      </tr>
+      <tr>
+        <td><strong>Keherwa (कहरवा)</strong></td>
+        <td>4/4 · Steady driving groove</td>
+        <td>96 – 120 BPM</td>
+        <td><em>Dha – Ge – Na – Ti | Na – Ka – Dhi – Na</em></td>
+      </tr>
+      <tr>
+        <td><strong>Dadra (दादरा)</strong></td>
+        <td>3/4 · Flowing waltz pulse</td>
+        <td>88 – 110 BPM</td>
+        <td><em>Dha – Dhin – Na | Dha – Tun – Na</em></td>
+      </tr>
+      <tr>
+        <td><strong>Tamang Selo (सेलो)</strong></td>
+        <td>4/4 · Energetic syncopated lift</td>
+        <td>118 – 138 BPM</td>
+        <td><em>Dhin – Ta – Ta – Kha | Ghin – Tin – Dhin – Ta</em></td>
+      </tr>
+      <tr>
+        <td><strong>Maruni (मारुनी)</strong></td>
+        <td>2/4 / 4/4 · Ceremonial swing</td>
+        <td>92 – 114 BPM</td>
+        <td><em>Dha – Kha – Dhin – Na | Tin – Ta – Tun – Na</em></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="article-callout">
+  <strong>Try these patterns live:</strong> Open the <a href="../../madal/">Virtual Madal Room</a> to trigger all 8 synthesized strokes (<em>Ghin, Dhin, Dha, Ta, Na, Kha, Tin, Tun</em>), switch between Jhyaure, Keherwa, Dadra, Tamang Selo, and Maruni presets, dial Studio Reverb &amp; Folk Swing, and watch the live oscilloscope &amp; spectrum analyzer.
+</div>
+
+<h2 id="sampling">4. Capturing Realism: Velocity Layers &amp; Round-Robin Sampling</h2>
+<p>The notorious “machine-gun effect” happens whenever a sampler plays the exact same audio clip repeatedly during fast rolls. To avoid lifeless patterns, authentic folk plugin sampling relies on two critical techniques:</p>
+<ul>
+  <li><strong>Velocity Layers:</strong> Recording each stroke (soft finger tap, medium palm strike, hard rim slap) separately across dynamic levels. Soft hits carry warm woody resonance; hard hits introduce brighter skin transients and slight natural pitch bloom.</li>
+  <li><strong>Round-Robin Cycling:</strong> Capturing 3–6 subtle takes per stroke at identical loudness and rotating through them automatically. Even repeated eighth-note strokes breathe like a human wrist alternating pressure.</li>
+  <li><strong>Clean Transient Editing:</strong> Trimming leading silence down to zero-crossing points ensures the MIDI trigger lands precisely on the musical grid inside FL Studio, Ableton Live, Logic Pro, or Cubase without sluggish pre-delay.</li>
+</ul>
+
+<h2 id="plugin-eng">5. Inside the VST3 / AU Plugin Architecture</h2>
+<p>Modern plugin distribution spans two ecosystems: <strong>VST3</strong> (Windows &amp; macOS DAWs) and <strong>Audio Unit (AU)</strong> (macOS Logic Pro / GarageBand). Building around C++ / JUCE frameworks separates the real-time audio thread—where allocating memory or touching disk causes instant clicks and dropouts—from the graphical user interface thread.</p>
+<p>Key engineering considerations for a lightweight Madal plugin include pre-buffering short attack headers in RAM, applying gentle velocity-mapped envelopes (attack, release, gain, pan), supporting scale/pitch fine-tuning so the drum locks musically to the song’s tonic key, and providing zero-latency direct playback for live MIDI keyboard triggering.</p>
+
+<h2 id="mixing">6. Mixing a Virtual Madal Inside Modern DAWs</h2>
+<p>Once your Madal pattern feels alive, tasteful processing helps it sit seamlessly beside acoustic guitars, bansuri, synths, or modern basslines:</p>
+<ul>
+  <li><strong>Carve Low-End Space:</strong> Apply a gentle high-pass filter around 50–65 Hz to remove sub-rumble while letting the fundamental body punch around 100–145 Hz breathe.</li>
+  <li><strong>Reduce Boxiness Carefully:</strong> A subtle 2–3 dB cut around 320–450 Hz often opens clarity when pairing Madal with male vocals or acoustic strumming.</li>
+  <li><strong>Keep Folk Swing Intact:</strong> Even on a grid-locked track, delaying off-beat treble taps by 5–12 milliseconds gives the pattern an unmistakable mountain lilt.</li>
+  <li><strong>Short Room Space:</strong> Avoid giant cavernous hall reverbs on rapid folk rolls; a tight wooden-room reverb (0.6–1.1s decay) keeps every crisp <em>ta</em> and <em>kha</em> articulation intact.</li>
+</ul>
+
+<h2 id="try-browser">7. Play It Right Now in Your Browser</h2>
+<p>Explore the open repository at <a href="https://github.com/prchapagain/advancedmadal" target="_blank" rel="noopener noreferrer">github.com/prchapagain/advancedmadal</a>, visit the <a href="../../projects/madal-vst/">Nepali Madal VST experiment page</a>, or jump straight into the <a href="../../madal/">Virtual Madal Room</a> to tap live beats directly on desktop or mobile.</p></div><div data-lang-block="ne" hidden><h2>१. नेपाली लोक संगीतको धड्कन: मादल</h2>
+<p>दोहोरी साँझ, असारे भाका, विवाह वा देउसी–भैलो—<strong>मादल</strong> नेपाली संगीतको मूल पहिचान हो। तर सामान्य घर वा कोठाको स्टुडियोमा असली मादल सफासँग रेकर्ड गर्न कठिन हुन्छ। यही समस्या समाधान गर्न र नेपालको राष्ट्रिय बाजाको मौलिक ध्वनि आधुनिक DAW (FL Studio, Ableton, Logic Pro) मा सुरक्षित राख्न <strong>नेपाली मादल VST</strong> (<a href="https://github.com/prchapagain/advancedmadal" target="_blank" rel="noopener noreferrer">advancedmadal</a>) निर्माण गरिएको हो।</p>
+<blockquote>“डिजिटल लोक बाजा त्यतिबेला मात्र जीवन्त सुनिन्छ जब हरेक प्रहारमा औँलाको दबाब र काठको प्राकृतिक गुञ्जनको सूक्ष्म फरक कायम रहन्छ।”</blockquote>
+
+<h2>२. मादलको ध्वनि संरचना</h2>
+<ul>
+  <li><strong>खमार वा उत्तिसको काठ:</strong> बीचमा फराकिलो र दुई छेउमा साँघुरो भित्री खोक्रोले ९०–१८० Hz को न्यानो गहिराइ दिन्छ।</li>
+  <li><strong>दायाँ र बायाँ पुर्दा:</strong> सानो दायाँ भागले तीखो, स्पष्ट र गुञ्जयमान बोल निकाल्छ भने ठूलो बायाँ भागले गहिरो ताल थाम्छ।</li>
+  <li><strong>खरी:</strong> छालाको बीचमा लगाइने कालो खरीले मादललाई साधारण ड्रमभन्दा फरक सुरिलो ध्वनि दिन्छ।</li>
+</ul>
+
+<h2>३. प्रमुख नेपाली ताल र बोलहरू</h2>
+<div class="article-table-wrap">
+  <table class="article-table">
+    <thead><tr><th>ताल</th><th>मात्रा / लय</th><th>सामान्य गति</th><th>नमूना बोल</th></tr></thead>
+    <tbody>
+      <tr><td><strong>झ्याउरे</strong></td><td>६/८ · चञ्चल लोक लय</td><td>११२ – १३२ BPM</td><td><em>घिन् – ता – धिन् | ना – खा – ता</em></td></tr>
+      <tr><td><strong>कहरवा</strong></td><td>४/४ · स्थिर र बलियो चाल</td><td>९६ – १२० BPM</td><td><em>धा – गे – ना – ति | ना – क – धि – ना</em></td></tr>
+      <tr><td><strong>दादरा</strong></td><td>३/४ · मीठो बग्ने ताल</td><td>८८ – ११० BPM</td><td><em>धा – धिन् – ना | धा – तुन् – ना</em></td></tr>
+      <tr><td><strong>तामाङ सेलो</strong></td><td>४/४ · ऊर्जावान् उफ्रने लय</td><td>११८ – १३८ BPM</td><td><em>धिन् – ता – ता – खा | घिन् – तिन् – धिन् – ता</em></td></tr>
+      <tr><td><strong>मारुनी</strong></td><td>२/४ · पारम्परिक झ्याली लय</td><td>९२ – ११४ BPM</td><td><em>धा – खा – धिन् – ना | तिन् – ता – तुन् – ना</em></td></tr>
+    </tbody>
+  </table>
+</div>
+<div class="article-callout">
+  <strong>अहिले नै बजाउनुहोस्:</strong> <a href="../../madal/">भर्चुअल मादल कक्ष</a> मा ८ वटै बोल बजाउनुहोस्, रिभर्ब र लोक स्विङ मिलाउनुहोस् र झ्याउरे, कहरवा, दादरा, सेलो तथा मारुनी ताल प्रत्यक्ष सुन्नुहोस्।
+</div>
+
+<h2>४. भेलोसिटी लेयर, राउन्ड-रोबिन र मिक्सिङ</h2>
+<p>एउटै ध्वनि लगातार दोहोरिँदा मेसिनजस्तो कृत्रिम सुनिन्छ। त्यसैले <strong>भेलोसिटी लेयर</strong> (नरमदेखि कडा प्रहारसम्म फरक रेकर्डिङ) र <strong>राउन्ड-रोबिन</strong> (एउटै बोलका ३–६ फरक टेक पालैपालो बज्ने प्रविधि) प्रयोग गरिन्छ।</p>
+<ul>
+  <li>५०–६५ Hz मुनि हल्का हाई-पास फिल्टर लगाएर अनावश्यक भारीपन हटाउनुहोस्।</li>
+  <li>३२०–४५० Hz तिर २–३ dB घटाएमा स्वर र गितारसँग मादल सफासँग बस्छ।</li>
+  <li>लामो हल रिभर्बको सट्टा छोटो कोठाको रिभर्ब (०.६–१.१ सेकेन्ड) प्रयोग गर्नुहोस् ताकि बोलको स्पष्टता कायम रहोस्।</li>
+</ul>
+<p>खुला रिपोजिटरी: <a href="https://github.com/prchapagain/advancedmadal" target="_blank" rel="noopener noreferrer">github.com/prchapagain/advancedmadal</a>।</p></div>
+        </article>
+
+        
+
+        <div class="post-engagement" id="post-engagement" aria-label="Like, comment, and share"></div>
+
+        <div class="author-sig">
+          <div class="author-sig-left">
+            <img src="../../assets/img/prlab/avatar.jpg" alt="PR Chapagain" />
+            <div>
+              <strong style="font-family:var(--font-display);font-size:1.02rem;display:block;">PR Chapagain</strong>
+              <span style="font-size:0.82rem;color:var(--text-secondary);" data-t="rd_author_role">Writer, Developer &amp; Sound Explorer</span>
+            </div>
+          </div>
+          <a href="../../lab/?tab=quote&text=%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%AE%E0%A4%BE%E0%A4%A6%E0%A4%B2%20VST%3A%20%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%20%E0%A4%AC%E0%A4%BE%E0%A4%9C%E0%A4%BE%E0%A4%95%E0%A5%8B%20%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BF%E0%A4%9F%E0%A4%B2%20%E0%A4%B0%E0%A5%82%E0%A4%AA" class="btn btn-gold btn-sm" data-t="rd_to_quote">Turn into Quote Card →</a>
+        </div>
+
+        <div class="prev-next-grid">
+          <a href="../merobaja-pro-vst/" class="pn-card">
+            <img src="../../assets/img/thumbs/merobaja-pro.jpg" alt="MeroBaja Pro VST: Eastern Virtual Instruments" />
+            <span data-t="bl_prev">← Previous Blog Post</span>
+            <strong data-ne="मेरोबाजा प्रो VST: हिमाली र पूर्वीय बाजाको संग्रह">MeroBaja Pro VST: Eastern Virtual Instruments</strong>
+          </a>
+          <a href="../fm-player/" class="pn-card" style="text-align:right;align-items:flex-end;">
+            <img src="../../assets/img/thumbs/fm-player.jpg" alt="MeroTube &amp; Nepali FM Radio Player" />
+            <span data-t="bl_next">Next Blog Post →</span>
+            <strong data-ne="मेरोट्युब र नेपाली एफएम रेडियो प्लेयर">MeroTube &amp; Nepali FM Radio Player</strong>
+          </a>
+        </div>
+
+        
+        <div class="related-section">
+          <span class="eyebrow" style="margin:0;" data-t="rd_more">More in this collection</span>
+          <div class="related-grid">
+            <a href="../nepdate-patro/" class="related-card"><small>2024-09-01 · 6 min</small><strong data-ne="नेपडेट पात्रो: वेब र एन्ड्रोइडका लागि नेपाली पात्रो">NepDate Patro: A Comprehensive Nepali Calendar</strong></a><a href="../cv-maker/" class="related-card"><small>2024-07-26 · 4 min</small><strong data-ne="सीभी मेकर: ब्राउजरमै सुरक्षित बायोडाटा बनाउने उपकरण">CV Maker: Privacy-First Browser Resume Builder</strong></a><a href="../merobaja-pro-vst/" class="related-card"><small>2024-02-04 · 4 min</small><strong data-ne="मेरोबाजा प्रो VST: हिमाली र पूर्वीय बाजाको संग्रह">MeroBaja Pro VST: Eastern Virtual Instruments</strong></a>
+          </div>
+        </div>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <strong style="font-family:var(--font-display);color:var(--text);">PR Chapagain <span style="color:var(--gold);" data-t="brand_sub">Labs</span></strong>
+          <span style="margin-left:0.65rem;" data-t="footer_tagline">A world of digital experiments.</span>
+        </div>
+        <div class="footer-links">
+          <a href="../../blog/" data-t="nav_blog">Blog</a>
+          <a href="../../writings/" data-t="nav_writings">Sahitya</a>
+          <a href="../../lab/" data-t="nav_lab">Lab</a>
+          <a href="../../projects/" data-t="nav_projects">Projects</a>
+          <a href="../../madal/" data-t="nav_madal">Madal Room</a>
+          <a href="../../about/" data-t="nav_about">About</a>
+          <a href="../../contact/" data-t="nav_contact">Contact</a>
+          <a href="../../hisabkitab/privacy.html" data-t="footer_privacy">HisabKitab Privacy</a>
+          <a href="../../admin/" data-t="footer_admin">Admin</a>
+        </div>
+      </div>
+      <div class="footer-meta-row">
+        <span>© 2026 PR Chapagain · prchapagain.com.np</span>
+        <div class="footer-socials" aria-label="Social profiles">
+          <a class="footer-social-btn" href="https://github.com/prchapagain" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+          </a>
+          <a class="footer-social-btn" href="https://www.facebook.com/prchapagain/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8.2h2.76l.41-3.2H13.5V8.55c0-.93.26-1.56 1.59-1.56h1.7V4.12a22.7 22.7 0 0 0-2.48-.13c-2.45 0-4.13 1.5-4.13 4.25v2.36H7.4v3.2h2.78V22h3.32Z"/></svg>
+          </a>
+          <a class="footer-social-btn" href="https://www.instagram.com/prchapagain_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a class="footer-social-btn" href="https://t.me/prchapagain" target="_blank" rel="noopener noreferrer" aria-label="Telegram" title="Telegram">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+          </a>
+          <a class="footer-social-btn" href="https://wa.me/9779817417650" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 0 1-12.5 7.3L3 20l1.2-5.3A8.4 8.4 0 1 1 21 11.5Z"/></svg>
+          </a>
+          <a class="footer-social-btn" href="mailto:pharshucg@gmail.com" aria-label="Email" title="Email">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="mobile-dock" aria-label="Mobile realms">
+    <a class="dock-item " href="../../"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg><span data-t="dock_home">Home</span></a><a class="dock-item active" href="../../blog/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg><span data-t="dock_blog">Blog</span></a><a class="dock-item " href="../../writings/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span data-t="dock_writings">Sahitya</span></a><a class="dock-item " href="../../lab/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/></svg><span data-t="dock_lab">Lab</span></a><a class="dock-item " href="../../projects/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg><span data-t="dock_vault">Projects</span></a>
+  </nav>
+
+  <div class="cmd-backdrop" id="cmd-backdrop" role="dialog" aria-modal="true" aria-label="Warp Drive Search">
+    <div class="cmd-dialog">
+      <div class="cmd-input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--gold);"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="cmd-input" data-tp="cmd_ph" placeholder="Search realms, tools, projects, stories, or poems…" autocomplete="off" />
+        <span class="kbd">ESC</span>
+      </div>
+      <div class="cmd-results" id="cmd-results"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="../../assets/js/posts-data.js"></script>
+  <script src="../../assets/js/nepali-tools.js"></script>
+  <script src="../../assets/js/audio-engine.js"></script>
+  <script src="../../assets/js/i18n.js"></script>
+  <script src="../../assets/js/feed-engine.js"></script>
+  <script src="../../assets/js/analytics.js"></script>
+  <script src="../../assets/js/universe.js"></script>
+  <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const U = window.PR_UNIVERSE;
+        const id = "madalvst-by-pk", totalMins = 6;
+        const art = document.getElementById("post-article");
+        let theme = localStorage.getItem("prlabs_reader_theme") || "dark";
+        let fs = Number(localStorage.getItem("prlabs_reader_fs")) || 19.5;
+        const applyPrefs = () => {
+          document.body.setAttribute("data-reader-theme", theme);
+          art.style.setProperty("--post-fs", fs + "px");
+          document.querySelectorAll("[data-rtheme]").forEach(b => b.classList.toggle("active", b.dataset.rtheme === theme));
+          localStorage.setItem("prlabs_reader_theme", theme);
+          localStorage.setItem("prlabs_reader_fs", String(fs));
+        };
+        applyPrefs();
+        document.querySelectorAll("[data-rtheme]").forEach(b => b.addEventListener("click", () => { theme = b.dataset.rtheme; applyPrefs(); }));
+        document.getElementById("fs-down").addEventListener("click", () => { fs = Math.max(15, fs - 1.5); applyPrefs(); });
+        document.getElementById("fs-up").addEventListener("click", () => { fs = Math.min(27, fs + 1.5); applyPrefs(); });
+        document.getElementById("focus-btn").addEventListener("click", (e) => {
+          const on = document.body.classList.toggle("focus-mode");
+          e.target.classList.toggle("active", on);
+          U.toast(U.t(on ? "toast_focus_on" : "toast_focus_off"));
+        });
+
+        const bar = document.getElementById("reading-progress");
+        const rem = document.getElementById("rem-time");
+        let lastPct = 0;
+        const paintRem = () => {
+          if (!rem) return;
+          const left = Math.max(1, Math.ceil(totalMins * (1 - lastPct / 100)));
+          rem.textContent = lastPct > 94 ? U.t("rd_done") : (U.getLang() === "ne" ? left + " मिनेट बाँकी" : left + "m left");
+        };
+        window.addEventListener("scroll", () => {
+          const doc = document.documentElement;
+          const pct = Math.min(100, Math.max(0, (doc.scrollTop / (doc.scrollHeight - doc.clientHeight || 1)) * 100));
+          lastPct = pct; bar.style.width = pct + "%"; paintRem();
+        }, { passive: true });
+        paintRem();
+
+        const ttsBtn = document.getElementById("tts-btn");
+        let speaking = false;
+        const syncTts = () => { if (ttsBtn) ttsBtn.textContent = speaking ? U.t("rd_stop") : U.t("rd_listen"); };
+        if ("speechSynthesis" in window && ttsBtn) {
+          ttsBtn.addEventListener("click", () => {
+            if (speaking) { window.speechSynthesis.cancel(); speaking = false; ttsBtn.classList.remove("active"); syncTts(); return; }
+            const visible = art.querySelector("[data-lang-block]:not([hidden])") || art;
+            const ut = new SpeechSynthesisUtterance(visible.innerText.slice(0, 3500));
+            ut.lang = U.getLang() === "ne" ? "ne-NP" : "en-US";
+            ut.onend = () => { speaking = false; ttsBtn.classList.remove("active"); syncTts(); };
+            window.speechSynthesis.speak(ut);
+            speaking = true; ttsBtn.classList.add("active"); syncTts();
+          });
+          window.addEventListener("beforeunload", () => window.speechSynthesis.cancel());
+        } else if (ttsBtn) { ttsBtn.style.display = "none"; }
+
+        let bms = JSON.parse(localStorage.getItem("prlabs_bookmarks") || "[]");
+        const bmBtn = document.getElementById("bm-btn");
+        const syncBm = () => { const on = bms.includes(id); bmBtn.classList.toggle("active", on); bmBtn.textContent = U.t(on ? "rd_saved" : "rd_save"); };
+        syncBm();
+        bmBtn.addEventListener("click", () => {
+          bms = bms.includes(id) ? bms.filter(x => x !== id) : [...bms, id];
+          localStorage.setItem("prlabs_bookmarks", JSON.stringify(bms));
+          syncBm();
+          U.toast(U.t(bms.includes(id) ? "toast_saved" : "toast_unsaved"));
+        });
+        window.addEventListener("prlabs:langchange", () => { syncBm(); syncTts(); paintRem(); });
+
+        if (window.PR_FEED) {
+          window.PR_FEED.mountEngagement(document.getElementById("post-engagement"), {
+            postId: id,
+            title: "Nepali Madal VST: Digitizing the National Drum",
+            url: window.location.href,
+            startOpen: true
+          });
+        }
+        
+  (() => {
+    const root = document.getElementById("madal-mini");
+    const A = window.PR_AUDIO;
+    if (!root || !A) return;
+    let activeLoop = "";
+    const stopBtn = document.getElementById("mm-stop-btn");
+    const flash = (s) => {
+      const el = root.querySelector(`.madal-mini-pad[data-mstroke="${s}"]`);
+      if (!el) return;
+      el.classList.remove("hit"); void el.offsetWidth; el.classList.add("hit");
+      setTimeout(() => el.classList.remove("hit"), 150);
+    };
+    root.querySelectorAll(".madal-mini-pad").forEach((pad) => {
+      pad.addEventListener("pointerdown", () => {
+        A.playStroke(pad.dataset.mstroke);
+        flash(pad.dataset.mstroke);
+      });
+    });
+    const keys = { a:"ghin", s:"dhin", d:"dha", f:"ta", j:"na", k:"kha", l:"tin", ";":"tun" };
+    document.addEventListener("keydown", (e) => {
+      if (e.target.matches("input,textarea,select") || e.metaKey || e.ctrlKey) return;
+      const st = keys[e.key.toLowerCase()];
+      if (st) { A.playStroke(st); flash(st); }
+    });
+    const setActiveLoopUI = (name) => {
+      activeLoop = name || "";
+      root.querySelectorAll("[data-mloop]").forEach((b) => b.classList.toggle("active", b.dataset.mloop === activeLoop));
+      if (stopBtn) stopBtn.style.display = activeLoop ? "" : "none";
+    };
+    root.querySelectorAll("[data-mloop]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const name = btn.dataset.mloop;
+        if (activeLoop === name && A.isPlaying()) {
+          A.stopSeq(); setActiveLoopUI(""); return;
+        }
+        const preset = A.PRESETS[name];
+        if (!preset) return;
+        const tracks = {};
+        ["dhin","ghin","dha","ta","na","kha","tin","tun"].forEach((k) => {
+          tracks[k] = (preset.tracks[k] || new Array(preset.steps).fill(0)).slice(0, preset.steps);
+        });
+        A.setBpm(preset.bpm);
+        A.startSeq(() => tracks, () => preset.steps, (idx) => {
+          Object.keys(tracks).forEach((k) => { if (tracks[k][idx]) flash(k); });
+        });
+        setActiveLoopUI(name);
+      });
+    });
+    if (stopBtn) stopBtn.addEventListener("click", () => { A.stopSeq(); setActiveLoopUI(""); });
+    window.addEventListener("beforeunload", () => { if (A.isPlaying()) A.stopSeq(); });
+  })();
+
+      });
+      </script>
+</body>
+</html>

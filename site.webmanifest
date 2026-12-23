@@ -1,0 +1,21 @@
+{
+  "name": "PR Chapagain Labs",
+  "short_name": "PR Labs",
+  "description": "A world of digital experiments — Nepali virtual instruments, tools, stories, poems, and software by PR Chapagain.",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#05070b",
+  "background_color": "#05070b",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

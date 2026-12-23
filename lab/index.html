@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Experiment Lab — Nepali Transliteration, Quote Studio, BS–AD &amp; Panchang | PR Chapagain Labs</title>
+  <meta name="description" content="Interactive Nepali browser tools: live Roman-to-Devanagari transliteration, custom-photo HD Quote Card PNG generator, Bikram Sambat BS–AD converter, and Panchang sky explorer." />
+  <meta name="keywords" content="Nepali transliteration, Roman to Nepali Unicode, Nepali quote card maker, BS to AD converter, Bikram Sambat calendar, Nepali Panchang, PR Chapagain Labs" />
+  <meta name="author" content="PR Chapagain" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://prchapagain.com.np/lab/" />
+  <link rel="alternate" hreflang="en" href="https://prchapagain.com.np/lab/" />
+  <link rel="alternate" hreflang="ne" href="https://prchapagain.com.np/lab/" />
+  <link rel="alternate" hreflang="x-default" href="https://prchapagain.com.np/lab/" />
+  <meta name="theme-color" content="#05070b" />
+  <link rel="icon" href="../favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
+  <link rel="manifest" href="../site.webmanifest" />
+  <meta property="og:site_name" content="PR Chapagain Labs" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ne_NP" />
+  <meta property="og:url" content="https://prchapagain.com.np/lab/" />
+  <meta property="og:title" content="Experiment Lab — Nepali Transliteration, Quote Studio, BS–AD &amp; Panchang | PR Chapagain Labs" />
+  <meta property="og:description" content="Interactive Nepali browser tools: live Roman-to-Devanagari transliteration, custom-photo HD Quote Card PNG generator, Bikram Sambat BS–AD converter, and Panchang sky explorer." />
+  <meta property="og:image" content="https://prchapagain.com.np/assets/img/thumbs/lab.jpg" />
+  <meta property="og:image:secure_url" content="https://prchapagain.com.np/assets/img/thumbs/lab.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Experiment Lab — Nepali Transliteration, Quote Studio, BS–AD &amp; Panchang | PR Chapagain Labs" />
+  
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://prchapagain.com.np/lab/" />
+  <meta name="twitter:title" content="Experiment Lab — Nepali Transliteration, Quote Studio, BS–AD &amp; Panchang | PR Chapagain Labs" />
+  <meta name="twitter:description" content="Interactive Nepali browser tools: live Roman-to-Devanagari transliteration, custom-photo HD Quote Card PNG generator, Bikram Sambat BS–AD converter, and Panchang sky explorer." />
+  <meta name="twitter:image" content="https://prchapagain.com.np/assets/img/thumbs/lab.jpg" />
+  <meta name="twitter:image:alt" content="Experiment Lab — Nepali Transliteration, Quote Studio, BS–AD &amp; Panchang | PR Chapagain Labs" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/universe.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://prchapagain.com.np/"},{"@type":"ListItem","position":2,"name":"Digital Workbench","item":"https://prchapagain.com.np/lab/"}]},{"@type":"WebApplication","name":"PR Chapagain Digital Workbench","url":"https://prchapagain.com.np/lab/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@id":"https://prchapagain.com.np/#person"},"description":"Suite of browser-based Nepali tools: Roman-to-Devanagari transliteration, HD Quote Card PNG Studio, BS–AD Converter, and Panchang Explorer."}]}</script>
+  
+</head>
+<body class="">
+  <canvas id="cosmos-canvas" aria-hidden="true"></canvas>
+  <div id="warp-curtain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a href="../" class="brand" aria-label="PR Chapagain Labs Home">
+      <span class="brand-orb" aria-hidden="true">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/><circle cx="17" cy="7" r="1.4" fill="currentColor" stroke="none"/></svg>
+      </span>
+      <span>PR Chapagain <span style="color:var(--gold);font-weight:500;" data-t="brand_sub">Labs</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary realms">
+      <a class="nav-link "  href="../" data-t="nav_home">Home</a><a class="nav-link "  href="../blog/" data-t="nav_blog">Blog</a><a class="nav-link "  href="../writings/" data-t="nav_writings">Sahitya</a><a class="nav-link active" aria-current="page" href="../lab/" data-t="nav_lab">Lab</a><a class="nav-link "  href="../projects/" data-t="nav_projects">Projects</a><a class="nav-link "  href="../about/" data-t="nav_about">About</a><a class="nav-link "  href="../contact/" data-t="nav_contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button type="button" class="icon-btn" data-ambient-btn aria-label="Toggle ambient Himalayan sound" title="Ambient Soundscape">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      </button>
+      <button type="button" class="icon-btn cmd-trigger" id="cmd-trigger" aria-label="Warp Drive Search">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <span class="cmd-label" data-t="warp_label">Warp</span>
+        <span class="kbd">⌘K</span>
+      </button>
+      <button type="button" class="icon-btn" id="lang-toggle" aria-label="Switch language between English and Nepali">ने</button>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch theme"></button>
+    </div>
+  </header>
+
+  <main class="page-enter">
+    
+  <section class="realm-hero">
+    <div class="realm-bg" aria-hidden="true">
+      <img src="../assets/img/thumbs/lab.jpg" alt="Brass armillary sphere and acoustic wave" />
+      <div class="realm-vignette"></div>
+    </div>
+    <div class="container">
+      <span class="eyebrow" data-t="lb_eyebrow">Interactive Nepali Tools</span>
+      <h1 class="realm-hero-title" data-t="lb_title">The Experiment Lab</h1>
+      <p class="realm-hero-sub" data-t="lb_sub">Hands-on Nepali digital tools running 100% locally inside your browser — private, instantaneous, and built for both mobile and desktop.</p>
+    </div>
+  </section>
+
+  <section class="realm-body">
+    <div class="container">
+      <div class="lab-tabs" role="tablist">
+        <button type="button" class="filter-btn active" data-ltab="translit" data-t="lb_tab_tr">Nepali Transliteration</button>
+        <button type="button" class="filter-btn" data-ltab="quote" data-t="lb_tab_quote">HD Quote Card Studio (PNG)</button>
+        <button type="button" class="filter-btn" data-ltab="calendar" data-t="lb_tab_cal">BS ↔ AD &amp; Nepal Time</button>
+        <button type="button" class="filter-btn" data-ltab="panchang" data-t="lb_tab_pan">Panchang &amp; Sky</button>
+      </div>
+
+      <div class="rack-panel lab-panel active" id="lp-translit">
+        <div class="two-col">
+          <div>
+            <label class="field-label" for="tr-in"><span data-t="lb_tr_in">Romanized Nepali Input</span><span class="mono" style="font-weight:400;color:var(--text-muted);" id="tr-stats">0 words</span></label>
+            <textarea id="tr-in" class="wb-textarea">namaste, pr chapagain labs ko naya sansar ma swagat cha.</textarea>
+          </div>
+          <div>
+            <label class="field-label" for="tr-out"><span data-t="lb_tr_out">Devanagari Unicode Output</span></label>
+            <textarea id="tr-out" class="wb-textarea wb-output" readonly></textarea>
+          </div>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.75rem;margin-top:1rem;">
+          <div style="display:flex;flex-wrap:wrap;gap:0.4rem;">
+            <button type="button" class="filter-btn" data-sample="namaste nepal, mero desh sundar cha." data-t="lb_sample_1">Namaste</button>
+            <button type="button" class="filter-btn" data-sample="merobaja ra madal ramro cha." data-t="lb_sample_2">MeroBaja</button>
+            <button type="button" class="filter-btn" data-sample="prabidhi ra sahitya ko naya prayog." data-t="lb_sample_3">Tech &amp; Poetry</button>
+          </div>
+          <div style="display:flex;gap:0.45rem;flex-wrap:wrap;">
+            <button type="button" class="btn btn-glass btn-sm" id="tr-clear" data-t="lb_tr_clear">Clear</button>
+            <button type="button" class="btn btn-glass btn-sm" id="tr-dl" data-t="lb_tr_dl">Download .txt</button>
+            <button type="button" class="btn btn-gold btn-sm" id="tr-copy" data-t="lb_tr_copy">Copy Output</button>
+          </div>
+        </div>
+        <div class="phonetic-grid">
+          <div class="phonetic-chip"><span>ka / kha</span><strong>क / ख</strong></div>
+          <div class="phonetic-chip"><span>ga / gha</span><strong>ग / घ</strong></div>
+          <div class="phonetic-chip"><span>cha / chha</span><strong>च / छ</strong></div>
+          <div class="phonetic-chip"><span>Ta / Tha</span><strong>ट / ठ</strong></div>
+          <div class="phonetic-chip"><span>ta / tha</span><strong>त / थ</strong></div>
+          <div class="phonetic-chip"><span>dha / na</span><strong>ध / न</strong></div>
+          <div class="phonetic-chip"><span>ksh / gya</span><strong>क्ष / ज्ञ</strong></div>
+          <div class="phonetic-chip"><span>aa / ee / oo</span><strong>आ / ई / ऊ</strong></div>
+        </div>
+      </div>
+
+      <div class="rack-panel lab-panel" id="lp-quote">
+        <div class="two-col" style="align-items:center;">
+          <div>
+            <label class="field-label" for="q-txt"><span data-t="lb_q_label">Quote, Muktak, or Lyric</span></label>
+            <textarea id="q-txt" class="wb-textarea" style="min-height:115px;">झरी पर्दा सधैं घर बार्नु पर्छ गरिबले,
+कैयौं दिनरात भोकै टार्नु पर्छ गरिबले।</textarea>
+            <label class="field-label" for="q-auth" style="margin-top:0.85rem;"><span data-t="lb_q_attr">Attribution</span></label>
+            <input id="q-auth" class="wb-input" value="PR Chapagain · Muktak" />
+            <div class="fx-card" style="margin-top:0.85rem;">
+              <div class="field-label"><span data-t="lb_q_fs">Font Size</span><span class="mono" id="q-fs-val">46px</span></div>
+              <input type="range" id="q-fs" min="30" max="66" value="46" />
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.85rem;">
+              <button type="button" class="filter-btn active" data-qs="midnight" data-t="lb_qt_midnight">Midnight Gold</button>
+              <button type="button" class="filter-btn" data-qs="teal" data-t="lb_qt_teal">Alpine Teal</button>
+              <button type="button" class="filter-btn" data-qs="dusk" data-t="lb_qt_dusk">Himalayan Dusk</button>
+              <button type="button" class="filter-btn" data-qs="paper" data-t="lb_qt_paper">Parchment</button>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.6rem;align-items:center;">
+              <button type="button" class="filter-btn active" data-ratio="16x10" data-t="lb_qr_16x10">16:10</button>
+              <button type="button" class="filter-btn" data-ratio="1x1" data-t="lb_qr_1x1">1:1 Square</button>
+              <button type="button" class="filter-btn" data-ratio="4x5" data-t="lb_qr_4x5">4:5 Story</button>
+              <label class="file-upload-label"><span data-t="lb_q_upload">+ Upload Photo</span> <input type="file" id="q-bg-upload" accept="image/*" /></label>
+              <button type="button" class="filter-btn" id="q-bg-clear" style="display:none;" data-t="lb_q_remove">Remove Photo</button>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.65rem;">
+              <button type="button" class="filter-btn" data-qpreset="0">Muktak #1</button>
+              <button type="button" class="filter-btn" data-qpreset="1">Muktak #2</button>
+              <button type="button" class="filter-btn" data-qpreset="2">Labs Motto</button>
+            </div>
+            <button type="button" class="btn btn-gold btn-sm" id="q-dl" style="margin-top:1.1rem;" data-t="lb_q_dl">Download HD PNG ↓</button>
+          </div>
+          <div><canvas id="quote-canvas"></canvas></div>
+        </div>
+      </div>
+
+      <div class="rack-panel lab-panel" id="lp-calendar">
+        <p class="mono" data-npt-clock style="color:var(--gold-bright);margin-top:0;">Loading…</p>
+        <div class="two-col">
+          <div>
+            <label class="field-label" for="ad-in"><span data-t="lb_cal_ad2bs">AD → Bikram Sambat</span></label>
+            <input type="date" id="ad-in" class="wb-input" min="1943-04-14" max="2034-04-13" style="margin-bottom:0.85rem;" />
+            <div class="converted-result" id="ad-res"></div>
+          </div>
+          <div>
+            <label class="field-label"><span data-t="lb_cal_bs2ad">Bikram Sambat → AD</span></label>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0.5rem;margin-bottom:0.85rem;">
+              <select id="bs-y" class="wb-select"></select>
+              <select id="bs-m" class="wb-select"></select>
+              <input id="bs-d" type="number" class="wb-input" min="1" max="32" value="1" />
+            </div>
+            <div class="converted-result" id="bs-res"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rack-panel lab-panel" id="lp-panchang">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.8rem;margin-bottom:1.25rem;">
+          <div style="display:flex;align-items:center;gap:0.65rem;flex-wrap:wrap;">
+            <label for="astro-date" style="font-size:0.86rem;font-weight:600;color:var(--text-secondary);" data-t="lb_pan_date">Date:</label>
+            <input type="date" id="astro-date" class="wb-input" style="width:auto;" />
+          </div>
+          <span class="mono" style="font-size:0.72rem;color:var(--text-muted);" data-t="lb_pan_ref">Kathmandu · 27.72°N, 85.32°E · Approximate Ephemeris</span>
+        </div>
+        <div class="panchang-grid">
+          <div class="moon-box" id="p-moon"></div>
+          <div class="astro-tiles" id="p-tiles"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <strong style="font-family:var(--font-display);color:var(--text);">PR Chapagain <span style="color:var(--gold);" data-t="brand_sub">Labs</span></strong>
+          <span style="margin-left:0.65rem;" data-t="footer_tagline">A world of digital experiments.</span>
+        </div>
+        <div class="footer-links">
+          <a href="../blog/" data-t="nav_blog">Blog</a>
+          <a href="../writings/" data-t="nav_writings">Sahitya</a>
+          <a href="../lab/" data-t="nav_lab">Lab</a>
+          <a href="../projects/" data-t="nav_projects">Projects</a>
+          <a href="../madal/" data-t="nav_madal">Madal Room</a>
+          <a href="../about/" data-t="nav_about">About</a>
+          <a href="../contact/" data-t="nav_contact">Contact</a>
+          <a href="../hisabkitab/privacy.html" data-t="footer_privacy">HisabKitab Privacy</a>
+          <a href="../admin/" data-t="footer_admin">Admin</a>
+        </div>
+      </div>
+      <div class="footer-meta-row">
+        <span>© 2026 PR Chapagain · prchapagain.com.np</span>
+        <div class="footer-socials" aria-label="Social profiles">
+          <a class="footer-social-btn" href="https://github.com/prchapagain" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+          </a>
+          <a class="footer-social-btn" href="https://www.facebook.com/prchapagain/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8.2h2.76l.41-3.2H13.5V8.55c0-.93.26-1.56 1.59-1.56h1.7V4.12a22.7 22.7 0 0 0-2.48-.13c-2.45 0-4.13 1.5-4.13 4.25v2.36H7.4v3.2h2.78V22h3.32Z"/></svg>
+          </a>
+          <a class="footer-social-btn" href="https://www.instagram.com/prchapagain_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a class="footer-social-btn" href="https://t.me/prchapagain" target="_blank" rel="noopener noreferrer" aria-label="Telegram" title="Telegram">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+          </a>
+          <a class="footer-social-btn" href="https://wa.me/9779817417650" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 0 1-12.5 7.3L3 20l1.2-5.3A8.4 8.4 0 1 1 21 11.5Z"/></svg>
+          </a>
+          <a class="footer-social-btn" href="mailto:pharshucg@gmail.com" aria-label="Email" title="Email">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="mobile-dock" aria-label="Mobile realms">
+    <a class="dock-item " href="../"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg><span data-t="dock_home">Home</span></a><a class="dock-item " href="../blog/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg><span data-t="dock_blog">Blog</span></a><a class="dock-item " href="../writings/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span data-t="dock_writings">Sahitya</span></a><a class="dock-item active" href="../lab/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/></svg><span data-t="dock_lab">Lab</span></a><a class="dock-item " href="../projects/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg><span data-t="dock_vault">Projects</span></a>
+  </nav>
+
+  <div class="cmd-backdrop" id="cmd-backdrop" role="dialog" aria-modal="true" aria-label="Warp Drive Search">
+    <div class="cmd-dialog">
+      <div class="cmd-input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--gold);"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="cmd-input" data-tp="cmd_ph" placeholder="Search realms, tools, projects, stories, or poems…" autocomplete="off" />
+        <span class="kbd">ESC</span>
+      </div>
+      <div class="cmd-results" id="cmd-results"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="../assets/js/posts-data.js"></script>
+  <script src="../assets/js/nepali-tools.js"></script>
+  <script src="../assets/js/audio-engine.js"></script>
+  <script src="../assets/js/i18n.js"></script>
+  <script src="../assets/js/feed-engine.js"></script>
+  <script src="../assets/js/analytics.js"></script>
+  <script src="../assets/js/universe.js"></script>
+  <script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const T = window.PR_LAB_TOOLS, U = window.PR_UNIVERSE;
+    const qs = new URLSearchParams(location.search);
+    const showTab = (name) => {
+      document.querySelectorAll("[data-ltab]").forEach(b => b.classList.toggle("active", b.dataset.ltab === name));
+      document.querySelectorAll(".lab-panel").forEach(p => p.classList.toggle("active", p.id === "lp-" + name));
+      if (name === "quote") drawQ();
+      if (name === "panchang") drawAstro();
+    };
+    document.querySelectorAll("[data-ltab]").forEach(b => b.addEventListener("click", () => showTab(b.dataset.ltab)));
+
+    const ti = document.getElementById("tr-in"), to = document.getElementById("tr-out"), ts = document.getElementById("tr-stats");
+    const runTr = () => {
+      const res = T.transliterateText(ti.value); to.value = res;
+      const wc = res.trim() ? res.trim().split(/\s+/).length : 0;
+      ts.textContent = U.getLang() === "ne" ? T.toNepaliDigits(wc) + " शब्द · " + T.toNepaliDigits(res.length) + " अक्षर" : wc + " words · " + res.length + " chars";
+    };
+    ti.addEventListener("input", runTr); runTr();
+    document.querySelectorAll("[data-sample]").forEach(b => b.addEventListener("click", () => { ti.value = b.dataset.sample; runTr(); }));
+    document.getElementById("tr-clear").addEventListener("click", () => { ti.value = ""; runTr(); });
+    document.getElementById("tr-copy").addEventListener("click", () => U.copyText(to.value, U.t("toast_tr_copied")));
+    document.getElementById("tr-dl").addEventListener("click", () => {
+      const blob = new Blob([to.value], { type: "text/plain;charset=utf-8" });
+      const a = document.createElement("a"); a.download = "nepali-unicode.txt"; a.href = URL.createObjectURL(blob); a.click();
+    });
+
+    let qStyle = "midnight", ratio = "16x10", customBgImg = null, qFs = 46;
+    const qc = document.getElementById("quote-canvas"), qt = document.getElementById("q-txt"), qa = document.getElementById("q-auth");
+    if (qs.get("text")) qt.value = qs.get("text");
+    const presets = [
+      ["झरी पर्दा सधैं घर बार्नु पर्छ गरिबले,\nकैयौं दिनरात भोकै टार्नु पर्छ गरिबले।", "PR Chapagain · Muktak"],
+      ["थाहा छ साथ छोडी गयौ र पनि,\nवरिपरि खोज्छ नजर बर्सौं भयो।", "PR Chapagain · Muktak"],
+      ["A world of digital experiments.\nA personal archive of ideas, projects, and creative explorations.", "PR Chapagain Labs"]
+    ];
+    const palettes = {
+      midnight: ["#070b14","#161e2e","#f4f6fa","#e8ae48","#8fa2bb"],
+      teal: ["#061417","#123236","#f0faf9","#3cc5b6","#8fbcb8"],
+      dusk: ["#1b2434","#3e2d34","#fff8ee","#f2bd6b","#d9c8bb"],
+      paper: ["#f6efe0","#e7d9be","#241c13","#9b5a07","#665441"]
+    };
+    const dims = { "16x10": [1280, 800], "1x1": [1080, 1080], "4x5": [1080, 1350] };
+    function drawQ() {
+      const [W, H] = dims[ratio]; qc.width = W; qc.height = H;
+      const g = qc.getContext("2d");
+      const [c1, c2, ink, acc, sub] = palettes[qStyle];
+      if (customBgImg) {
+        const sc = Math.max(W / customBgImg.width, H / customBgImg.height);
+        const dw = customBgImg.width * sc, dh = customBgImg.height * sc;
+        g.drawImage(customBgImg, (W - dw) / 2, (H - dh) / 2, dw, dh);
+        g.fillStyle = "rgba(5,7,11,0.58)"; g.fillRect(0, 0, W, H);
+      } else {
+        const gr = g.createLinearGradient(0, 0, W, H); gr.addColorStop(0, c1); gr.addColorStop(1, c2);
+        g.fillStyle = gr; g.fillRect(0, 0, W, H);
+      }
+      g.strokeStyle = acc; g.globalAlpha = 0.42; g.lineWidth = 3; g.strokeRect(48, 48, W - 96, H - 96); g.globalAlpha = 1;
+      g.fillStyle = acc; g.font = "700 100px Georgia, serif"; g.fillText("“", 88, 165);
+      g.fillStyle = customBgImg ? "#f5f7fa" : ink; g.font = "600 " + qFs + "px 'Noto Serif Devanagari', Georgia, serif";
+      const lines = [];
+      for (const rl of (qt.value || "").split("\n")) {
+        let cur = "";
+        for (const w of rl.split(/\s+/)) {
+          const test = cur ? cur + " " + w : w;
+          if (g.measureText(test).width > W - 220) { lines.push(cur); cur = w; } else cur = test;
+        }
+        if (cur) lines.push(cur);
+      }
+      const lh = Math.round(qFs * 1.56); g.textAlign = "center";
+      let y = (H - lines.length * lh) / 2 + qFs * 0.55;
+      for (const l of lines.slice(0, 9)) { g.fillText(l, W / 2, y); y += lh; }
+      g.fillStyle = acc; g.font = "600 26px 'Outfit', sans-serif"; g.fillText("— " + (qa.value || "PR Chapagain"), W / 2, H - 135);
+      g.fillStyle = customBgImg ? "#cbd5e1" : sub; g.font = "500 18px 'JetBrains Mono', monospace"; g.fillText("PR Chapagain Labs", W / 2, H - 86);
+      g.textAlign = "left";
+    }
+    qt.addEventListener("input", drawQ); qa.addEventListener("input", drawQ);
+    document.getElementById("q-fs").addEventListener("input", (e) => { qFs = Number(e.target.value); document.getElementById("q-fs-val").textContent = qFs + "px"; drawQ(); });
+    document.querySelectorAll("[data-qs]").forEach(b => b.addEventListener("click", () => { qStyle = b.dataset.qs; document.querySelectorAll("[data-qs]").forEach(x=>x.classList.toggle("active",x===b)); drawQ(); }));
+    document.querySelectorAll("[data-ratio]").forEach(b => b.addEventListener("click", () => { ratio = b.dataset.ratio; document.querySelectorAll("[data-ratio]").forEach(x=>x.classList.toggle("active",x===b)); drawQ(); }));
+    document.querySelectorAll("[data-qpreset]").forEach(b => b.addEventListener("click", () => { const p = presets[Number(b.dataset.qpreset)]; if (p) { qt.value = p[0]; qa.value = p[1]; drawQ(); } }));
+    document.getElementById("q-bg-upload").addEventListener("change", (e) => {
+      const file = e.target.files?.[0]; if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => { const im = new Image(); im.onload = () => { customBgImg = im; document.getElementById("q-bg-clear").style.display = ""; drawQ(); }; im.src = reader.result; };
+      reader.readAsDataURL(file);
+    });
+    document.getElementById("q-bg-clear").addEventListener("click", (e) => { customBgImg = null; e.target.style.display = "none"; drawQ(); });
+    document.getElementById("q-dl").addEventListener("click", () => { drawQ(); const a = document.createElement("a"); a.download = "pr-chapagain-labs-quote.png"; a.href = qc.toDataURL("image/png"); a.click(); U.toast(U.t("toast_q_dl")); });
+    drawQ();
+
+    const adIn = document.getElementById("ad-in"), adRes = document.getElementById("ad-res");
+    const bsY = document.getElementById("bs-y"), bsM = document.getElementById("bs-m"), bsD = document.getElementById("bs-d"), bsRes = document.getElementById("bs-res");
+    for (let y = 2000; y <= 2090; y++) bsY.add(new Option(y + " BS", y));
+    T.BS_MONTHS_EN.forEach((m, i) => bsM.add(new Option((i+1) + ". " + m + " (" + T.BS_MONTHS_NE[i] + ")", i+1)));
+    const updAd = () => { const [y,m,d] = adIn.value.split("-").map(Number); const b = T.adToBs(y,m,d); adRes.innerHTML = b ? `<span class="big-date">${b.monthNameNe} ${T.toNepaliDigits(b.day)}, ${T.toNepaliDigits(b.year)}</span><small>${b.weekdayEn} · ${b.monthNameEn} ${b.day}, ${b.year} BS</small>` : "Out of range"; };
+    const updBs = () => { const a = T.bsToAd(Number(bsY.value), Number(bsM.value), Number(bsD.value)||1); bsRes.innerHTML = a ? `<span class="big-date">${a.iso}</span><small>${a.weekdayEn} AD</small>` : "Invalid date"; };
+    const n = T.getNepalNow(), iso = `${n.getUTCFullYear()}-${String(n.getUTCMonth()+1).padStart(2,"0")}-${String(n.getUTCDate()).padStart(2,"0")}`;
+    adIn.value = iso; updAd();
+    const tb = T.adToBs(n.getUTCFullYear(), n.getUTCMonth()+1, n.getUTCDate());
+    if (tb) { bsY.value = tb.year; bsM.value = tb.month; bsD.value = tb.day; updBs(); }
+    adIn.addEventListener("change", updAd); bsY.addEventListener("change", updBs); bsM.addEventListener("change", updBs); bsD.addEventListener("input", updBs);
+
+    const aDate = document.getElementById("astro-date"); aDate.value = iso;
+    function drawAstro() {
+      const val = aDate.value;
+      const dt = (!val || val === iso) ? new Date() : new Date(val + "T06:00:00Z");
+      const p = T.computePanchang(dt);
+      document.getElementById("p-moon").innerHTML = T.renderMoonSvg(p.elongation) + `<strong style="font-family:var(--font-display);">${p.phaseLabel}</strong><small style="color:var(--text-secondary);">${p.illumination}% ${U.t("lb_pan_illum")}</small>`;
+      document.getElementById("p-tiles").innerHTML = `
+        <div class="astro-tile"><span>${U.t("lb_pan_tithi")}</span><strong>${p.tithiName}</strong><small>${p.paksha}</small></div>
+        <div class="astro-tile"><span>${U.t("lb_pan_nak")}</span><strong>${p.nakshatra}</strong><small>${U.t("lb_pan_nak_sub")}</small></div>
+        <div class="astro-tile"><span>${U.t("lb_pan_rashi")}</span><strong>${p.rashi.split(" ")[0]}</strong><small>${p.rashi}</small></div>
+        <div class="astro-tile"><span>${U.t("lb_pan_sun")}</span><strong>${p.sunrise} / ${p.sunset}</strong><small>${U.t("lb_pan_sun_sub")}</small></div>
+        <div class="astro-tile"><span>${U.t("lb_pan_jd")}</span><strong class="mono">${p.jd}</strong><small>Ayanamsha ${p.ayanamsha}°</small></div>
+        <div class="astro-tile"><span>${U.t("lb_pan_sid")}</span><strong class="mono">${p.sunSid}° / ${p.moonSid}°</strong><small>${U.t("lb_pan_sid_sub")}</small></div>
+      `;
+    }
+    aDate.addEventListener("change", drawAstro); drawAstro();
+    window.addEventListener("prlabs:langchange", () => { runTr(); drawAstro(); });
+
+    if (qs.get("tab")) showTab(qs.get("tab"));
+  });
+  </script>
+</body>
+</html>

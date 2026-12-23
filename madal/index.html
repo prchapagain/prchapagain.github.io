@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Virtual Madal Studio — Online Nepali Drum Synth | PR Chapagain Labs</title>
+  <meta name="description" content="Play an 8-pad synthesized Nepali Madal with studio reverb, folk swing, tap tempo, saved beats, and a 16-step beat sequencer right in your browser." />
+  <meta name="keywords" content="Virtual Madal, Nepali Madal online, Madal VST, Madal beat sequencer, Jhyaure rhythm, Keherwa, Tamang Selo, Maruni, PR Chapagain Labs" />
+  <meta name="author" content="PR Chapagain" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://prchapagain.com.np/madal/" />
+  <link rel="alternate" hreflang="en" href="https://prchapagain.com.np/madal/" />
+  <link rel="alternate" hreflang="ne" href="https://prchapagain.com.np/madal/" />
+  <link rel="alternate" hreflang="x-default" href="https://prchapagain.com.np/madal/" />
+  <meta name="theme-color" content="#05070b" />
+  <link rel="icon" href="../favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
+  <link rel="manifest" href="../site.webmanifest" />
+  <meta property="og:site_name" content="PR Chapagain Labs" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ne_NP" />
+  <meta property="og:url" content="https://prchapagain.com.np/madal/" />
+  <meta property="og:title" content="Virtual Madal Studio — Online Nepali Drum Synth | PR Chapagain Labs" />
+  <meta property="og:description" content="Play an 8-pad synthesized Nepali Madal with studio reverb, folk swing, tap tempo, saved beats, and a 16-step beat sequencer right in your browser." />
+  <meta property="og:image" content="https://prchapagain.com.np/assets/img/thumbs/madal.jpg" />
+  <meta property="og:image:secure_url" content="https://prchapagain.com.np/assets/img/thumbs/madal.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Virtual Madal Studio — Online Nepali Drum Synth | PR Chapagain Labs" />
+  
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://prchapagain.com.np/madal/" />
+  <meta name="twitter:title" content="Virtual Madal Studio — Online Nepali Drum Synth | PR Chapagain Labs" />
+  <meta name="twitter:description" content="Play an 8-pad synthesized Nepali Madal with studio reverb, folk swing, tap tempo, saved beats, and a 16-step beat sequencer right in your browser." />
+  <meta name="twitter:image" content="https://prchapagain.com.np/assets/img/thumbs/madal.jpg" />
+  <meta name="twitter:image:alt" content="Virtual Madal Studio — Online Nepali Drum Synth | PR Chapagain Labs" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/universe.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://prchapagain.com.np/"},{"@type":"ListItem","position":2,"name":"Virtual Madal Room","item":"https://prchapagain.com.np/madal/"}]},{"@type":"WebApplication","name":"Virtual Madal Room","url":"https://prchapagain.com.np/madal/","applicationCategory":"MultimediaApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@id":"https://prchapagain.com.np/#person"},"description":"Browser-based synthesized Nepali Madal drum workstation with 8 strokes, studio reverb, folk swing, and 16-step sequencer."}]}</script>
+  
+</head>
+<body class="">
+  <canvas id="cosmos-canvas" aria-hidden="true"></canvas>
+  <div id="warp-curtain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a href="../" class="brand" aria-label="PR Chapagain Labs Home">
+      <span class="brand-orb" aria-hidden="true">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/><circle cx="17" cy="7" r="1.4" fill="currentColor" stroke="none"/></svg>
+      </span>
+      <span>PR Chapagain <span style="color:var(--gold);font-weight:500;" data-t="brand_sub">Labs</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary realms">
+      <a class="nav-link "  href="../" data-t="nav_home">Home</a><a class="nav-link "  href="../blog/" data-t="nav_blog">Blog</a><a class="nav-link "  href="../writings/" data-t="nav_writings">Sahitya</a><a class="nav-link "  href="../lab/" data-t="nav_lab">Lab</a><a class="nav-link "  href="../projects/" data-t="nav_projects">Projects</a><a class="nav-link "  href="../about/" data-t="nav_about">About</a><a class="nav-link "  href="../contact/" data-t="nav_contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button type="button" class="icon-btn" data-ambient-btn aria-label="Toggle ambient Himalayan sound" title="Ambient Soundscape">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      </button>
+      <button type="button" class="icon-btn cmd-trigger" id="cmd-trigger" aria-label="Warp Drive Search">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <span class="cmd-label" data-t="warp_label">Warp</span>
+        <span class="kbd">⌘K</span>
+      </button>
+      <button type="button" class="icon-btn" id="lang-toggle" aria-label="Switch language between English and Nepali">ने</button>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch theme"></button>
+    </div>
+  </header>
+
+  <main class="page-enter">
+    
+  <section class="realm-hero">
+    <div class="realm-bg" aria-hidden="true">
+      <img src="../assets/img/thumbs/madal.jpg" alt="Nepali Madal studio" />
+      <div class="realm-vignette"></div>
+    </div>
+    <div class="container">
+      <span class="eyebrow" data-t="md_eyebrow">Audio DSP Studio · Nepali Percussion</span>
+      <h1 class="realm-hero-title" data-t="md_title">Virtual Madal Studio</h1>
+      <p class="realm-hero-sub" data-t="md_sub">Inspired by Nepali Madal VST &amp; MeroBaja Pro — play 8 expressive strokes, sculpt studio reverb &amp; folk swing, tap tempo, and save your own beats right in the browser.</p>
+    </div>
+  </section>
+
+  <section class="realm-body">
+    <div class="container">
+      <div class="rack-panel">
+        <div class="viz-grid">
+          <div class="viz-box"><span class="viz-label" data-t="md_scope">Oscilloscope · Time Domain</span><canvas id="scope-canvas"></canvas></div>
+          <div class="viz-box"><span class="viz-label" data-t="md_spec">Harmonic Spectrum · Frequency</span><canvas id="spec-canvas"></canvas></div>
+        </div>
+
+        <div class="pads-deck" id="pads-deck">
+          <button type="button" class="madal-pad" data-stroke="ghin"><span class="pad-glyph">घिं</span><strong data-t="pad_ghin">Ghin (Bass)</strong><span class="mono" style="font-size:0.68rem;color:var(--text-muted);">KEY A</span></button>
+          <button type="button" class="madal-pad" data-stroke="dhin"><span class="pad-glyph">धीं</span><strong data-t="pad_dhin">Dhin (Deep)</strong><span class="mono" style="font-size:0.68rem;color:var(--text-muted);">KEY S</span></button>
+          <button type="button" class="madal-pad" data-stroke="dha"><span class="pad-glyph">धा</span><strong data-t="pad_dha">Dha (Full)</strong><span class="mono" style="font-size:0.68rem;color:var(--text-muted);">KEY D</span></button>
+          <button type="button" class="madal-pad" data-stroke="ta"><span class="pad-glyph">ता</span><strong data-t="pad_ta">Ta (Crisp)</strong><span class="mono" style="font-size:0.68rem;color:var(--text-muted);">KEY F</span></button>
+          <button type="button" class="madal-pad" data-stroke="na"><span class="pad-glyph">ना</span><strong data-t="pad_na">Na (Soft)</strong><span class="mono" style="font-size:0.68rem;color:var(--text-muted);">KEY J</span></button>
+          <button type="button" class="madal-pad" data-stroke="kha"><span class="pad-glyph">ख</span><strong data-t="pad_kha">Kha (Slap)</strong><span class="mono" style="font-size:0.68rem;color:var(--text-muted);">KEY K</span></button>
+          <button type="button" class="madal-pad" data-stroke="tin"><span class="pad-glyph">तिं</span><strong data-t="pad_tin">Tin (Bright)</strong><span class="mono" style="font-size:0.68rem;color:var(--text-muted);">KEY L</span></button>
+          <button type="button" class="madal-pad" data-stroke="tun"><span class="pad-glyph">तुन</span><strong data-t="pad_tun">Tun (Ring)</strong><span class="mono" style="font-size:0.68rem;color:var(--text-muted);">KEY ;</span></button>
+        </div>
+      </div>
+
+      <div class="rack-panel">
+        <div class="toolbar" style="margin-bottom:0.85rem;">
+          <div>
+            <span class="eyebrow" style="margin-bottom:0.25rem;" data-t="md_seq_kicker">Interactive Pattern Matrix</span>
+            <h2 style="margin:0;font-family:var(--font-display);font-size:1.5rem;" data-t="md_seq_title">Folk Beat Sequencer</h2>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:0.42rem;">
+            <button type="button" class="btn btn-gold btn-sm" id="seq-play" data-t="md_play">Play ▶</button>
+            <button type="button" class="btn btn-glass btn-sm" id="tap-tempo-btn" data-t="md_tap">Tap BPM</button>
+            <button type="button" class="btn btn-glass btn-sm" id="seq-save" data-t="md_save">Save Beat</button>
+            <button type="button" class="btn btn-glass btn-sm" id="seq-load" data-t="md_load">Load Beat</button>
+            <button type="button" class="btn btn-glass btn-sm" id="seq-clear" data-t="md_clear">Clear</button>
+          </div>
+        </div>
+
+        <div class="filter-bar" style="margin-bottom:0.85rem;">
+          <button type="button" class="filter-btn active" data-preset="jhyaure" data-t="pr_jhyaure">Jhyaure 6/8</button>
+          <button type="button" class="filter-btn" data-preset="keherwa" data-t="pr_keherwa">Keherwa 4/4</button>
+          <button type="button" class="filter-btn" data-preset="dadra" data-t="pr_dadra">Dadra 3/4</button>
+          <button type="button" class="filter-btn" data-preset="selo" data-t="pr_selo">Tamang Selo</button>
+          <button type="button" class="filter-btn" data-preset="maruni" data-t="pr_maruni">Maruni</button>
+        </div>
+
+        <div class="seq-wrap">
+          <table class="seq-table" id="seq-table"></table>
+        </div>
+        <div class="swipe-hint" data-t="md_swipe">Swipe horizontally → for all steps</div>
+
+        <div class="fx-grid-5">
+          <div class="fx-card">
+            <div class="field-label"><span data-t="md_fx_tempo">Tempo</span><span class="mono" id="fx-bpm-val">118</span></div>
+            <input type="range" id="fx-bpm" min="65" max="165" value="118" />
+          </div>
+          <div class="fx-card">
+            <div class="field-label"><span data-t="md_fx_tune">Tuning</span><span class="mono" id="fx-pitch-val">0%</span></div>
+            <input type="range" id="fx-pitch" min="0.8" max="1.25" step="0.01" value="1" />
+          </div>
+          <div class="fx-card">
+            <div class="field-label"><span data-t="md_fx_reverb">Studio Reverb</span><span class="mono" id="fx-reverb-val">24%</span></div>
+            <input type="range" id="fx-reverb" min="0" max="0.8" step="0.02" value="0.24" />
+          </div>
+          <div class="fx-card">
+            <div class="field-label"><span data-t="md_fx_swing">Folk Swing</span><span class="mono" id="fx-swing-val">0%</span></div>
+            <input type="range" id="fx-swing" min="0" max="0.32" step="0.02" value="0" />
+          </div>
+          <div class="fx-card">
+            <div class="field-label"><span data-t="md_fx_out">Master Out</span><span class="mono" id="fx-gain-val">85%</span></div>
+            <input type="range" id="fx-gain" min="0.1" max="1" step="0.05" value="0.85" />
+          </div>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;gap:0.65rem;margin-top:1.5rem;">
+          <a href="../projects/madal-vst/" class="btn btn-glass btn-sm" data-t="md_link_vst">Nepali Madal VST Page →</a>
+          <a href="../projects/merobaja-pro/" class="btn btn-glass btn-sm" data-t="md_link_mb">MeroBaja Pro Page →</a>
+          <a href="../blog/madalvst-by-pk/" class="btn btn-glass btn-sm" data-t="md_link_story">Read Blog Post →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <strong style="font-family:var(--font-display);color:var(--text);">PR Chapagain <span style="color:var(--gold);" data-t="brand_sub">Labs</span></strong>
+          <span style="margin-left:0.65rem;" data-t="footer_tagline">A world of digital experiments.</span>
+        </div>
+        <div class="footer-links">
+          <a href="../blog/" data-t="nav_blog">Blog</a>
+          <a href="../writings/" data-t="nav_writings">Sahitya</a>
+          <a href="../lab/" data-t="nav_lab">Lab</a>
+          <a href="../projects/" data-t="nav_projects">Projects</a>
+          <a href="../madal/" data-t="nav_madal">Madal Room</a>
+          <a href="../about/" data-t="nav_about">About</a>
+          <a href="../contact/" data-t="nav_contact">Contact</a>
+          <a href="../hisabkitab/privacy.html" data-t="footer_privacy">HisabKitab Privacy</a>
+          <a href="../admin/" data-t="footer_admin">Admin</a>
+        </div>
+      </div>
+      <div class="footer-meta-row">
+        <span>© 2026 PR Chapagain · prchapagain.com.np</span>
+        <div class="footer-socials" aria-label="Social profiles">
+          <a class="footer-social-btn" href="https://github.com/prchapagain" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+          </a>
+          <a class="footer-social-btn" href="https://www.facebook.com/prchapagain/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8.2h2.76l.41-3.2H13.5V8.55c0-.93.26-1.56 1.59-1.56h1.7V4.12a22.7 22.7 0 0 0-2.48-.13c-2.45 0-4.13 1.5-4.13 4.25v2.36H7.4v3.2h2.78V22h3.32Z"/></svg>
+          </a>
+          <a class="footer-social-btn" href="https://www.instagram.com/prchapagain_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a class="footer-social-btn" href="https://t.me/prchapagain" target="_blank" rel="noopener noreferrer" aria-label="Telegram" title="Telegram">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+          </a>
+          <a class="footer-social-btn" href="https://wa.me/9779817417650" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 0 1-12.5 7.3L3 20l1.2-5.3A8.4 8.4 0 1 1 21 11.5Z"/></svg>
+          </a>
+          <a class="footer-social-btn" href="mailto:pharshucg@gmail.com" aria-label="Email" title="Email">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="mobile-dock" aria-label="Mobile realms">
+    <a class="dock-item " href="../"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg><span data-t="dock_home">Home</span></a><a class="dock-item " href="../blog/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg><span data-t="dock_blog">Blog</span></a><a class="dock-item " href="../writings/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span data-t="dock_writings">Sahitya</span></a><a class="dock-item " href="../lab/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/></svg><span data-t="dock_lab">Lab</span></a><a class="dock-item " href="../projects/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg><span data-t="dock_vault">Projects</span></a>
+  </nav>
+
+  <div class="cmd-backdrop" id="cmd-backdrop" role="dialog" aria-modal="true" aria-label="Warp Drive Search">
+    <div class="cmd-dialog">
+      <div class="cmd-input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--gold);"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="cmd-input" data-tp="cmd_ph" placeholder="Search realms, tools, projects, stories, or poems…" autocomplete="off" />
+        <span class="kbd">ESC</span>
+      </div>
+      <div class="cmd-results" id="cmd-results"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="../assets/js/posts-data.js"></script>
+  <script src="../assets/js/nepali-tools.js"></script>
+  <script src="../assets/js/audio-engine.js"></script>
+  <script src="../assets/js/i18n.js"></script>
+  <script src="../assets/js/feed-engine.js"></script>
+  <script src="../assets/js/analytics.js"></script>
+  <script src="../assets/js/universe.js"></script>
+  <script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const A = window.PR_AUDIO, U = window.PR_UNIVERSE;
+    A.attachScope(document.getElementById("scope-canvas"));
+    A.attachSpectrum(document.getElementById("spec-canvas"));
+
+    const TRACKS = ["dhin", "ghin", "dha", "ta", "na", "kha", "tin", "tun"];
+    let stepsCount = 12, matrix = {};
+    const resetMatrix = (n = 16) => { stepsCount = n; TRACKS.forEach(t => matrix[t] = new Array(n).fill(0)); };
+
+    const table = document.getElementById("seq-table");
+    const renderSeq = () => {
+      table.innerHTML = TRACKS.map(t => `<tr><td class="seq-label">${t.toUpperCase()}</td>${
+        matrix[t].map((v, i) => `<td><button type="button" class="seq-cell ${v ? "on" : ""} ${i % 4 === 0 ? "bar-start" : ""}" data-track="${t}" data-i="${i}" style="width:100%;" aria-label="${t} step ${i+1}"></button></td>`).join("")
+      }</tr>`).join("");
+      table.querySelectorAll(".seq-cell").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const t = btn.dataset.track, i = Number(btn.dataset.i);
+          matrix[t][i] = matrix[t][i] ? 0 : 1;
+          btn.classList.toggle("on", !!matrix[t][i]);
+          if (matrix[t][i]) A.playStroke(t);
+        });
+      });
+    };
+
+    const loadPreset = (name) => {
+      const p = A.PRESETS[name]; if (!p) return;
+      resetMatrix(p.steps);
+      Object.entries(p.tracks).forEach(([t, arr]) => { if (matrix[t]) matrix[t] = arr.slice(0, p.steps); });
+      document.getElementById("fx-bpm").value = p.bpm;
+      document.getElementById("fx-bpm-val").textContent = p.bpm;
+      A.setBpm(p.bpm); renderSeq();
+    };
+
+    const flash = (s) => {
+      const el = document.querySelector(`.madal-pad[data-stroke="${s}"]`);
+      if (!el) return;
+      el.classList.remove("hit"); void el.offsetWidth; el.classList.add("hit");
+      setTimeout(() => el.classList.remove("hit"), 160);
+    };
+
+    document.querySelectorAll(".madal-pad").forEach(p => p.addEventListener("pointerdown", (e) => {
+      if (e.type === "touchstart") e.preventDefault();
+      A.playStroke(p.dataset.stroke); flash(p.dataset.stroke);
+    }));
+
+    const keys = { a:"ghin", s:"dhin", d:"dha", f:"ta", j:"na", k:"kha", l:"tin", ";":"tun" };
+    document.addEventListener("keydown", (e) => {
+      if (e.target.matches("input,textarea,select") || e.metaKey || e.ctrlKey) return;
+      const st = keys[e.key.toLowerCase()];
+      if (st) { A.playStroke(st); flash(st); }
+    });
+
+    const onStep = (idx) => {
+      table.querySelectorAll(".seq-cell").forEach(c => c.classList.toggle("playhead", Number(c.dataset.i) === idx));
+      TRACKS.forEach(t => { if (matrix[t][idx]) flash(t); });
+    };
+
+    const playBtn = document.getElementById("seq-play");
+    const syncPlayLabel = () => { playBtn.textContent = A.isPlaying() ? U.t("md_stop") : U.t("md_play"); };
+    window.addEventListener("prlabs:langchange", syncPlayLabel);
+    const restartIfPlaying = () => { if (A.isPlaying()) A.startSeq(() => matrix, () => stepsCount, onStep); };
+    playBtn.addEventListener("click", () => {
+      if (A.isPlaying()) { A.stopSeq(); table.querySelectorAll(".playhead").forEach(c=>c.classList.remove("playhead")); }
+      else { A.startSeq(() => matrix, () => stepsCount, onStep); }
+      syncPlayLabel();
+    });
+
+    document.getElementById("seq-save").addEventListener("click", () => {
+      localStorage.setItem("prlabs_saved_beat", JSON.stringify({ stepsCount, bpm: Number(document.getElementById("fx-bpm").value), matrix }));
+      U.toast(U.t("toast_beat_saved"));
+    });
+    document.getElementById("seq-load").addEventListener("click", () => {
+      try {
+        const saved = JSON.parse(localStorage.getItem("prlabs_saved_beat") || "null");
+        if (!saved) { U.toast(U.t("toast_beat_none")); return; }
+        stepsCount = saved.stepsCount || 12; matrix = saved.matrix;
+        document.getElementById("fx-bpm").value = saved.bpm || 118;
+        document.getElementById("fx-bpm-val").textContent = saved.bpm || 118;
+        A.setBpm(saved.bpm || 118); renderSeq(); restartIfPlaying();
+        U.toast(U.t("toast_beat_loaded"));
+      } catch { U.toast(U.t("toast_beat_none")); }
+    });
+
+    let taps = [];
+    document.getElementById("tap-tempo-btn").addEventListener("click", () => {
+      const now = performance.now();
+      if (taps.length && now - taps[taps.length - 1] > 2000) taps = [];
+      taps.push(now); if (taps.length > 5) taps.shift();
+      if (taps.length >= 2) {
+        const diffs = taps.slice(1).map((t, i) => t - taps[i]);
+        const avg = diffs.reduce((a, b) => a + b, 0) / diffs.length;
+        const calcBpm = Math.max(65, Math.min(165, Math.round(60000 / avg)));
+        document.getElementById("fx-bpm").value = calcBpm;
+        document.getElementById("fx-bpm-val").textContent = calcBpm;
+        A.setBpm(calcBpm); restartIfPlaying();
+      }
+      A.playStroke("kha");
+    });
+
+    document.getElementById("seq-clear").addEventListener("click", () => { resetMatrix(stepsCount); renderSeq(); });
+    document.querySelectorAll("[data-preset]").forEach(b => b.addEventListener("click", () => {
+      document.querySelectorAll("[data-preset]").forEach(x => x.classList.toggle("active", x === b));
+      loadPreset(b.dataset.preset); restartIfPlaying();
+    }));
+
+    document.getElementById("fx-bpm").addEventListener("input", (e) => { document.getElementById("fx-bpm-val").textContent = e.target.value; A.setBpm(e.target.value); restartIfPlaying(); });
+    document.getElementById("fx-pitch").addEventListener("input", (e) => { A.setPitch(e.target.value); document.getElementById("fx-pitch-val").textContent = Math.round((Number(e.target.value)-1)*100) + "%"; });
+    document.getElementById("fx-reverb").addEventListener("input", (e) => { A.setReverb(e.target.value); document.getElementById("fx-reverb-val").textContent = Math.round(Number(e.target.value)*100) + "%"; });
+    document.getElementById("fx-swing").addEventListener("input", (e) => { A.setSwing(e.target.value); document.getElementById("fx-swing-val").textContent = Math.round((Number(e.target.value)/0.32)*100) + "%"; });
+    document.getElementById("fx-gain").addEventListener("input", (e) => { A.setGain(e.target.value); document.getElementById("fx-gain-val").textContent = Math.round(Number(e.target.value)*100) + "%"; });
+
+    loadPreset("jhyaure");
+  });
+  </script>
+</body>
+</html>

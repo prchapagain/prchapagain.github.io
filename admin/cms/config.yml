@@ -1,0 +1,27 @@
+backend:
+  name: github
+  repo: prchapagain/prchapagain.com.np
+  branch: main
+  base_url: https://cms-oauth-proxy.pharshucg.workers.dev
+  auth_endpoint: /auth
+
+local_backend: true
+
+media_folder: "assets/img/posts" 
+public_folder: "/assets/img/posts"
+
+collections:
+  - name: "posts"
+    label: "Blog Posts"
+    folder: "_posts"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - { label: "Layout", name: "layout", widget: "hidden", default: "post" }
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Date", name: "date", widget: "datetime" }
+      - { label: "Author", name: "author", widget: "string", default: "PR Chapagain" }
+      - { label: "Category", name: "category", widget: "select", options: ["sahitya", "project"] }
+      - { label: "Tags", name: "tags", widget: "list" }
+      - { label: "Featured Image", name: "img", widget: "image", required: false }
+      - { label: "Body", name: "body", widget: "markdown" }

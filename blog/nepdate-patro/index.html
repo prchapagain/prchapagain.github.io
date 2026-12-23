@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>NepDate Patro: A Comprehensive Nepali Calendar | PR Chapagain Labs</title>
+  <meta name="description" content="A fast, clean, and ad-free Bikram Sambat calendar spanning web and Android — exploring BS astronomy, Panchang limbs, and offline conversion." />
+  <meta name="keywords" content="NepDate Patro: A Comprehensive Nepali Calendar, नेपडेट पात्रो: वेब र एन्ड्रोइडका लागि नेपाली पात्रो, PR Chapagain, project, Nepali literature, PR Chapagain Labs" />
+  <meta name="author" content="PR Chapagain" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://prchapagain.com.np/blog/nepdate-patro/" />
+  <link rel="alternate" hreflang="en" href="https://prchapagain.com.np/blog/nepdate-patro/" />
+  <link rel="alternate" hreflang="ne" href="https://prchapagain.com.np/blog/nepdate-patro/" />
+  <link rel="alternate" hreflang="x-default" href="https://prchapagain.com.np/blog/nepdate-patro/" />
+  <meta name="theme-color" content="#05070b" />
+  <link rel="icon" href="../../favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta property="og:site_name" content="PR Chapagain Labs" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ne_NP" />
+  <meta property="og:url" content="https://prchapagain.com.np/blog/nepdate-patro/" />
+  <meta property="og:title" content="NepDate Patro: A Comprehensive Nepali Calendar | PR Chapagain Labs" />
+  <meta property="og:description" content="A fast, clean, and ad-free Bikram Sambat calendar spanning web and Android — exploring BS astronomy, Panchang limbs, and offline conversion." />
+  <meta property="og:image" content="https://prchapagain.com.np/assets/img/thumbs/nepdate-patro.jpg" />
+  <meta property="og:image:secure_url" content="https://prchapagain.com.np/assets/img/thumbs/nepdate-patro.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="NepDate Patro: A Comprehensive Nepali Calendar | PR Chapagain Labs" />
+  <meta property="article:published_time" content="2024-09-01" /><meta property="article:author" content="PR Chapagain" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://prchapagain.com.np/blog/nepdate-patro/" />
+  <meta name="twitter:title" content="NepDate Patro: A Comprehensive Nepali Calendar | PR Chapagain Labs" />
+  <meta name="twitter:description" content="A fast, clean, and ad-free Bikram Sambat calendar spanning web and Android — exploring BS astronomy, Panchang limbs, and offline conversion." />
+  <meta name="twitter:image" content="https://prchapagain.com.np/assets/img/thumbs/nepdate-patro.jpg" />
+  <meta name="twitter:image:alt" content="NepDate Patro: A Comprehensive Nepali Calendar | PR Chapagain Labs" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/css/universe.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://prchapagain.com.np/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://prchapagain.com.np/blog/"},{"@type":"ListItem","position":3,"name":"NepDate Patro: A Comprehensive Nepali Calendar","item":"https://prchapagain.com.np/blog/nepdate-patro/"}]},{"@type":"BlogPosting","headline":"NepDate Patro: A Comprehensive Nepali Calendar","description":"A fast, clean, and ad-free Bikram Sambat calendar spanning web and Android — exploring BS astronomy, Panchang limbs, and offline conversion.","image":"https://prchapagain.com.np/assets/img/thumbs/nepdate-patro.jpg","datePublished":"2024-09-01","dateModified":"2024-09-01","author":{"@id":"https://prchapagain.com.np/#person"},"publisher":{"@id":"https://prchapagain.com.np/#person"},"inLanguage":["en","ne"],"mainEntityOfPage":"https://prchapagain.com.np/blog/nepdate-patro/","articleSection":"Blog","wordCount":1081,"timeRequired":"PT6M"}]}</script>
+  
+</head>
+<body class="post-page">
+  <canvas id="cosmos-canvas" aria-hidden="true"></canvas>
+  <div id="warp-curtain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a href="../../" class="brand" aria-label="PR Chapagain Labs Home">
+      <span class="brand-orb" aria-hidden="true">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/><circle cx="17" cy="7" r="1.4" fill="currentColor" stroke="none"/></svg>
+      </span>
+      <span>PR Chapagain <span style="color:var(--gold);font-weight:500;" data-t="brand_sub">Labs</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary realms">
+      <a class="nav-link "  href="../../" data-t="nav_home">Home</a><a class="nav-link active" aria-current="page" href="../../blog/" data-t="nav_blog">Blog</a><a class="nav-link "  href="../../writings/" data-t="nav_writings">Sahitya</a><a class="nav-link "  href="../../lab/" data-t="nav_lab">Lab</a><a class="nav-link "  href="../../projects/" data-t="nav_projects">Projects</a><a class="nav-link "  href="../../about/" data-t="nav_about">About</a><a class="nav-link "  href="../../contact/" data-t="nav_contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button type="button" class="icon-btn" data-ambient-btn aria-label="Toggle ambient Himalayan sound" title="Ambient Soundscape">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      </button>
+      <button type="button" class="icon-btn cmd-trigger" id="cmd-trigger" aria-label="Warp Drive Search">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <span class="cmd-label" data-t="warp_label">Warp</span>
+        <span class="kbd">⌘K</span>
+      </button>
+      <button type="button" class="icon-btn" id="lang-toggle" aria-label="Switch language between English and Nepali">ने</button>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch theme"></button>
+    </div>
+  </header>
+
+  <main class="page-enter">
+    
+      <div id="reading-progress" aria-hidden="true"></div>
+      <section class="post-hero">
+        <img class="post-hero-img" src="../../assets/img/thumbs/nepdate-patro.jpg" alt="NepDate Patro: A Comprehensive Nepali Calendar" />
+        <div class="post-hero-grad"></div>
+        <div class="container post-hero-inner">
+          <a href="../" class="mono" style="font-size:0.76rem;color:var(--gold-bright);letter-spacing:0.1em;text-transform:uppercase;" data-t="bl_back">← Back to Blog</a>
+          <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.65rem;margin-top:0.85rem;">
+            <span class="kind-badge project" data-t="kind_project">Project Essay</span>
+            <span class="mono" style="font-size:0.76rem;color:rgba(244,246,250,0.82);">2024-09-01 · 6 min · 1081 words</span>
+          </div>
+          <h1 class="post-title" data-ne="नेपडेट पात्रो: वेब र एन्ड्रोइडका लागि नेपाली पात्रो">NepDate Patro: A Comprehensive Nepali Calendar</h1>
+        </div>
+      </section>
+
+      <div class="post-layout">
+        <div class="post-tool-dock" role="toolbar" aria-label="Reading controls">
+          <div class="tool-seg" role="group" aria-label="Reading theme">
+            <button type="button" class="tool-pill active" data-rtheme="dark" data-t="rd_dark">Dark</button>
+            <button type="button" class="tool-pill" data-rtheme="sepia" data-t="rd_sepia">Sepia</button>
+            <button type="button" class="tool-pill" data-rtheme="paper" data-t="rd_paper">Paper</button>
+          </div>
+          <div class="tool-group">
+            <button type="button" class="tool-pill" id="fs-down" aria-label="Decrease font size">A-</button>
+            <button type="button" class="tool-pill" id="fs-up" aria-label="Increase font size">A+</button>
+            <button type="button" class="tool-pill" id="focus-btn" data-t="rd_focus">Focus</button>
+            <button type="button" class="tool-pill" id="tts-btn" data-t="rd_listen">🔊 Listen</button>
+            <button type="button" class="tool-pill" data-ambient-btn data-tk-on="rd_amb_on" data-tk-off="rd_amb">♪ Ambient</button>
+            <button type="button" class="tool-pill" id="bm-btn">☆ Save</button>
+            <span class="post-rem-time" id="rem-time">6m left</span>
+          </div>
+        </div>
+
+        
+
+        <article class="post-article " id="post-article">
+          <div data-lang-block="en"><nav class="article-toc" aria-label="Article contents">
+  <span class="article-toc-title">In This Deep Dive</span>
+  <ol>
+    <li><a href="#why-calm-calendar">Why Nepal Needed a Calmer, Ad-Free Calendar</a></li>
+    <li><a href="#bs-mechanics">How Bikram Sambat Actually Works (And Why Conversion Is Hard)</a></li>
+    <li><a href="#panchang-elements">Inside the Five Limbs of Panchang</a></li>
+    <li><a href="#npt-offset">The UTC+5:45 Time Zone &amp; Astronomical Reference</a></li>
+    <li><a href="#architecture">Engineering for Speed: Lookup Tables, Offline Mode &amp; Android</a></li>
+    <li><a href="#festival-rules">Festivals, Tithis &amp; Regional Observances</a></li>
+    <li><a href="#lessons">Design Principles &amp; What Comes Next</a></li>
+  </ol>
+</nav>
+
+<h2 id="why-calm-calendar">1. Why Nepal Needed a Calmer, Ad-Free Calendar</h2>
+<p>Open almost any popular Nepali calendar app or website today and the actual date is often buried beneath pop-up banners, flashing astrologer ads, clickbait headlines, and bloated tracking scripts. Yet a calendar is one of the most utilitarian tools a person opens every single day: checking a festival date, verifying a birth certificate in Bikram Sambat (BS), converting a contract deadline into Gregorian (AD), or confirming the sunrise window for a family ritual.</p>
+
+<p><strong>NepDate Patro</strong> began as a straightforward response to that frustration. The goal was simple: build a fast, accurate, completely ad-free Nepali calendar ecosystem spanning the web and Android where the date, tithi, and cultural context are immediately readable without fighting the interface.</p>
+
+<blockquote>“A calendar should feel like glancing at a clean wall chart in morning light — calm, instantaneous, and trustworthy enough that you never doubt whether a month has 30 or 32 days.”</blockquote>
+
+<h2 id="bs-mechanics">2. How Bikram Sambat Actually Works (And Why Conversion Is Hard)</h2>
+<p>Unlike the Gregorian (AD) calendar—where every month has a fixed length except February during leap years—the Nepali <strong>Bikram Sambat (BS)</strong> calendar is fundamentally solar-sidereal (<em>sauramasa</em>) in its civil month boundaries, anchored to the moment the Sun enters each sidereal zodiac sign (<em>Sankranti</em>). Because Earth’s orbit is slightly elliptical (moving faster near perihelion in January and slower near aphelion in July), the time the Sun spends in each 30° zodiac sector varies naturally throughout the year.</p>
+
+<p>In practical engineering terms, that means BS months cannot be calculated with a trivial four-year leap rule. Depending on the year and the exact Sankranti instant measured in Nepal Standard Time:</p>
+
+<div class="article-table-wrap">
+  <table class="article-table">
+    <thead>
+      <tr>
+        <th>Season / Month Group</th>
+        <th>Typical BS Months</th>
+        <th>Possible Day Range</th>
+        <th>Astronomical Reason</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Spring – Monsoon</strong></td>
+        <td>Baisakh, Jestha, Asar, Shrawan</td>
+        <td>30 – 32 days</td>
+        <td>Earth approaches aphelion (~July); Sun appears to move slower across the ecliptic.</td>
+      </tr>
+      <tr>
+        <td><strong>Autumn Transition</strong></td>
+        <td>Bhadra, Ashoj, Kartik</td>
+        <td>29 – 31 days</td>
+        <td>Intermediate orbital speed as Earth accelerates after aphelion.</td>
+      </tr>
+      <tr>
+        <td><strong>Winter – Late Winter</strong></td>
+        <td>Mangsir, Poush, Magh, Falgun</td>
+        <td>29 – 30 days</td>
+        <td>Earth approaches perihelion (~January); Sun crosses 30° sidereal arcs faster.</td>
+      </tr>
+      <tr>
+        <td><strong>Equinox Return</strong></td>
+        <td>Chaitra</td>
+        <td>30 – 31 days</td>
+        <td>Completes the sidereal solar cycle before Mesha Sankranti (Baisakh 1).</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<p>In addition, the civil year totals either <strong>365 or 366 days</strong> (occasionally producing a 32-day Asar or Jestha). That is why reliable Nepali date converters pair verified annual month-length lookup arrays (often covering BS 2000–2090+) with a strict reference anchor date—computing day offsets from that anchor rather than attempting fragile modulo math.</p>
+
+<div class="article-callout">
+  <strong>Try it inside this lab:</strong> Visit the <a href="../../lab/?tab=calendar">Digital Workbench BS ↔ AD Converter &amp; Panchang Explorer</a> to convert dates between BS 2000–2090 and AD live in the browser with zero server calls.
+</div>
+
+<h2 id="panchang-elements">3. Inside the Five Limbs of Panchang</h2>
+<p>Civil dates tell you the day of the solar month, while cultural life across Nepal follows the <strong>Panchang</strong> (literally “five limbs”). Understanding those five astronomical quantities makes calendar design far more honest and accurate:</p>
+<ul>
+  <li><strong>Tithi (Lunar Day):</strong> Defined by every 12° of angular separation between the Moon and the Sun (<span class="mono">moonLon − sunLon</span>). Because the Moon’s speed fluctuates, a single tithi can last anywhere from roughly 19 to 26 hours—creating occasional <em>kshaya tithi</em> (skipped at sunrise) or <em>vriddhi tithi</em> (spanning two sunrises).</li>
+  <li><strong>Vara (Weekday):</strong> The familiar seven-day solar cycle from Aitabar (Sunday) through Shanibar (Saturday).</li>
+  <li><strong>Nakshatra (Lunar Mansion):</strong> The Moon’s position across 27 equal divisions of the sidereal zodiac (13°20′ each), from Ashwini to Revati.</li>
+  <li><strong>Yoga:</strong> Calculated from the <em>sum</em> of sidereal solar and lunar longitudes divided into 27 segments of 13°20′.</li>
+  <li><strong>Karana:</strong> Half of a tithi (6° angular separation), used primarily in traditional auspicious timing (<em>muhurta</em>).</li>
+</ul>
+
+<h2 id="npt-offset">4. The UTC+5:45 Time Zone &amp; Astronomical Reference</h2>
+<p>Nepal Standard Time (<strong>NPT, UTC+05:45</strong>) is one of the rare quarter-hour time zones in the world, chosen in 1986 to match the local solar meridian near <strong>Gaurishankar / 86°15′E</strong>. Any calendar app that carelessly uses UTC midnight or India Standard Time (UTC+05:30, fifteen minutes behind) risks misclassifying a <em>tithi</em> or <em>Sankranti</em> boundary right around sunrise.</p>
+
+<p>Because traditional Nepali observances anchor the civil day’s festival to the tithi prevailing at local sunrise (<em>udaya-tithi</em>), handling timezone math explicitly—converting UTC timestamps directly to <code>+05:45</code> without letting the browser’s OS locale distort the hour—prevents subtle off-by-one bugs for Nepalis living abroad in the US, Europe, Gulf states, Japan, or Australia.</p>
+
+<h2 id="architecture">5. Engineering for Speed: Lookup Tables, Offline Mode &amp; Android</h2>
+<p>Originally launched as a lightweight web experience at <a href="https://nepdate.khumnath.com.np" target="_blank" rel="noopener noreferrer">nepdate.khumnath.com.np</a>, NepDate proved that instant startup matters more than flashy widgets. Every interaction follows three architectural rules:</p>
+<ul>
+  <li><strong>Tiny Client-Side Core:</strong> Representing 90+ years of BS month lengths requires only a couple kilobytes of integer arrays—meaning conversion happens in microseconds offline with zero network dependency.</li>
+  <li><strong>Offline-First Android Port:</strong> Moving from the web to a native Android application meant keeping sunrise, tithi, and month lookup logic entirely local to the device. No spinner while waiting on a remote API, minimal battery draw, and reliable access even on slow hill-region mobile connections.</li>
+  <li><strong>Zero Dark Patterns:</strong> No interstitial video ads blocking today’s date, no excessive background permissions, and clean high-contrast typography readable outdoors and in dark night mode.</li>
+</ul>
+
+<h2 id="festival-rules">6. Festivals, Tithis &amp; Regional Observances</h2>
+<p>One of the hardest non-technical problems in building a Nepali calendar is cultural nuance. National festivals like <strong>Bada Dashain</strong>, <strong>Tihar</strong>, and <strong>Chhath</strong> depend on lunar tithis combined with specific evening or afternoon windows (<em>Vijaya Dashami</em>, <em>Lakshmi Puja</em>, <em>Sandhya Arghya</em>). Regional jatras—such as Indra Jatra, Gai Jatra, Ghode Jatra, Maghe Sankranti, and Lhosar traditions—follow their own community calendars (including Nepal Sambat and lunar Tibetan-origin reckoning). Modeling each festival as structured metadata rather than hard-coded text makes future updates auditable and easy to verify against official Panchang publications.</p>
+
+<h2 id="lessons">7. Design Principles &amp; What Comes Next</h2>
+<p>Building NepDate reinforced a lesson that shapes everything in <strong>PR Chapagain Labs</strong>: respectful software respects both your time and your culture. Instead of stuffing twenty unrelated widgets onto one screen, focus on doing the core math cleanly, explaining the sky accurately, and giving the reader room to breathe.</p>
+<p>Explore the live <a href="../../lab/?tab=calendar">BS ↔ AD Converter &amp; Panchang Explorer</a> inside the Digital Workbench, or browse the <a href="../../projects/nepdate-patro/">NepDate Patro showcase page</a>.</p></div><div data-lang-block="ne" hidden><h2>१. शान्त र विज्ञापन-मुक्त नेपाली पात्रोको आवश्यकता</h2>
+<p>आजकाल अधिकांश नेपाली पात्रो एप वा वेबसाइट खोल्दा आजको मिति खोज्नै कठिन हुन्छ—पप-अप विज्ञापन, चम्किने ब्यानर र अनावश्यक समाचारले मुख्य स्क्रिन भरिएको हुन्छ। जबकि पात्रो हरेक दिन प्रयोग गरिने सरल साधन हो: चाडपर्व हेर्न, बिक्रम सम्बत् (BS) र ईस्वी सम्बत् (AD) मिति रूपान्तरण गर्न, वा सूर्योदय र तिथिको समय जान्न।</p>
+<p><strong>नेपडेट पात्रो (NepDate Patro)</strong> यही असहजताको सरल समाधानका रूपमा जन्मियो—वेब र एन्ड्रोइड दुवैमा छिटो, सटीक र पूर्ण रूपमा विज्ञापन-मुक्त नेपाली पात्रो अनुभव।</p>
+<blockquote>“पात्रो बिहानको उज्यालोमा भित्ते पात्रो हेरेजस्तै शान्त, तत्काल खुल्ने र भरपर्दो हुनुपर्छ।”</blockquote>
+
+<h2>२. बिक्रम सम्बत् कसरी काम गर्छ?</h2>
+<p>ईस्वी सम्बत् (AD) का महिनाहरू प्रायः निश्चित दिनका हुन्छन्, तर नेपाली <strong>बिक्रम सम्बत् (BS)</strong> सौर–निरयण गणना (संक्रान्ति) मा आधारित हुन्छ। सूर्यको वरिपरि पृथ्वीको कक्ष दीर्घवृत्ताकार भएकाले असार–साउनतिर सूर्य ढिलो हिँडेको देखिन्छ र महिना ३०–३२ दिनसम्म पुग्छ; मंसिर–पुस–माघतिर छिटो पार हुने भएकाले महिना प्रायः २९–३० दिनका हुन्छन्।</p>
+<div class="article-table-wrap">
+  <table class="article-table">
+    <thead><tr><th>मौसम / महिना समूह</th><th>बिक्रम सम्बत् महिना</th><th>दिन संख्या</th><th>कारण</th></tr></thead>
+    <tbody>
+      <tr><td><strong>वसन्त – वर्षा</strong></td><td>वैशाख, जेठ, असार, साउन</td><td>३० – ३२ दिन</td><td>पृथ्वी सूर्यबाट टाढा हुने समय; गति तुलनात्मक रूपमा ढिलो।</td></tr>
+      <tr><td><strong>शरद्</strong></td><td>भदौ, असोज, कात्तिक</td><td>२९ – ३१ दिन</td><td>मध्यम कक्षीय गति।</td></tr>
+      <tr><td><strong>शिशिर</strong></td><td>मंसिर, पुस, माघ, फागुन</td><td>२९ – ३० दिन</td><td>पृथ्वी सूर्यको नजिक; संक्रान्ति छिटो बदलिन्छ।</td></tr>
+      <tr><td><strong>चैत</strong></td><td>चैत</td><td>३० – ३१ दिन</td><td>मेष संक्रान्ति (वैशाख १) अघिको चक्र पूरा।</td></tr>
+    </tbody>
+  </table>
+</div>
+<div class="article-callout">
+  <strong>प्रत्यक्ष प्रयोग गर्नुहोस्:</strong> यसै वेबसाइटको <a href="../../lab/?tab=calendar">डिजिटल कार्यशालामा रहेको BS ↔ AD र पञ्चाङ्ग उपकरण</a> बाट बिक्रम सम्बत् २०००–२०९० बीचको मिति तुरुन्तै रूपान्तरण गर्न सक्नुहुन्छ।
+</div>
+
+<h2>३. पञ्चाङ्गका पाँच अङ्ग</h2>
+<ul>
+  <li><strong>तिथि:</strong> सूर्य र चन्द्रमाबीचको प्रत्येक १२° को कोणीय दूरीमा एक तिथि बदलिन्छ (करिब १९–२६ घण्टा)।</li>
+  <li><strong>वार:</strong> आइतबारदेखि शनिबारसम्मको सात दिने चक्र।</li>
+  <li><strong>नक्षत्र:</strong> चन्द्रमा अवस्थित २७ बराबर खण्डहरू (अश्विनीदेखि रेवतीसम्म)।</li>
+  <li><strong>योग:</strong> सूर्य र चन्द्रमाको निरयण देशान्तरको योगफलबाट गणना हुने २७ योग।</li>
+  <li><strong>करण:</strong> एक तिथिको आधा भाग (६° कोणीय दूरी), विशेषगरी शुभ साइत हेर्न प्रयोग हुने।</li>
+</ul>
+
+<h2>४. नेपालको समय क्षेत्र (UTC+5:45) र अफलाइन आर्किटेक्चर</h2>
+<p>नेपालको मानक समय (<strong>UTC+05:45</strong>) गौरीशङ्कर हिमालको देशान्तरमा आधारित छ। विदेशमा रहेका नेपालीहरूले पनि सही उदय-तिथि र चाडपर्व देखून् भन्नका लागि ब्राउजरको स्थानीय समयलाई सिधै <code>+05:45</code> मा रूपान्तरण गर्नु अनिवार्य हुन्छ।</p>
+<p>नेपडेटको मुख्य ९०+ वर्षे BS महिना-लम्बाइ डेटा केही किलोबाइटमै अट्छ—त्यसैले वेबमा होस् वा एन्ड्रोइड एपमा, इन्टरनेट बिना नै माइक्रोसेकेन्डमै मिति रूपान्तरण हुन्छ र ब्याट्री कम खपत हुन्छ।</p>
+<p>प्रत्यक्ष वेब अनुभव हेर्नुहोस्: <a href="https://nepdate.khumnath.com.np" target="_blank" rel="noopener noreferrer">nepdate.khumnath.com.np</a> वा <a href="../../projects/nepdate-patro/">नेपडेट प्रयोग पृष्ठ</a>।</p></div>
+        </article>
+
+        
+
+        <div class="post-engagement" id="post-engagement" aria-label="Like, comment, and share"></div>
+
+        <div class="author-sig">
+          <div class="author-sig-left">
+            <img src="../../assets/img/prlab/avatar.jpg" alt="PR Chapagain" />
+            <div>
+              <strong style="font-family:var(--font-display);font-size:1.02rem;display:block;">PR Chapagain</strong>
+              <span style="font-size:0.82rem;color:var(--text-secondary);" data-t="rd_author_role">Writer, Developer &amp; Sound Explorer</span>
+            </div>
+          </div>
+          <a href="../../lab/?tab=quote&text=%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%A1%E0%A5%87%E0%A4%9F%20%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%8B%3A%20%E0%A4%B5%E0%A5%87%E0%A4%AC%20%E0%A4%B0%20%E0%A4%8F%E0%A4%A8%E0%A5%8D%E0%A4%A1%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%87%E0%A4%A1%E0%A4%95%E0%A4%BE%20%E0%A4%B2%E0%A4%BE%E0%A4%97%E0%A4%BF%20%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%8B" class="btn btn-gold btn-sm" data-t="rd_to_quote">Turn into Quote Card →</a>
+        </div>
+
+        <div class="prev-next-grid">
+          <a href="../fm-player/" class="pn-card">
+            <img src="../../assets/img/thumbs/fm-player.jpg" alt="MeroTube &amp; Nepali FM Radio Player" />
+            <span data-t="bl_prev">← Previous Blog Post</span>
+            <strong data-ne="मेरोट्युब र नेपाली एफएम रेडियो प्लेयर">MeroTube &amp; Nepali FM Radio Player</strong>
+          </a>
+          <a href="../cv-maker/" class="pn-card" style="text-align:right;align-items:flex-end;">
+            <img src="../../assets/img/thumbs/cv-maker.jpg" alt="CV Maker: Privacy-First Browser Resume Builder" />
+            <span data-t="bl_next">Next Blog Post →</span>
+            <strong data-ne="सीभी मेकर: ब्राउजरमै सुरक्षित बायोडाटा बनाउने उपकरण">CV Maker: Privacy-First Browser Resume Builder</strong>
+          </a>
+        </div>
+
+        
+        <div class="related-section">
+          <span class="eyebrow" style="margin:0;" data-t="rd_more">More in this collection</span>
+          <div class="related-grid">
+            <a href="../cv-maker/" class="related-card"><small>2024-07-26 · 4 min</small><strong data-ne="सीभी मेकर: ब्राउजरमै सुरक्षित बायोडाटा बनाउने उपकरण">CV Maker: Privacy-First Browser Resume Builder</strong></a><a href="../merobaja-pro-vst/" class="related-card"><small>2024-02-04 · 4 min</small><strong data-ne="मेरोबाजा प्रो VST: हिमाली र पूर्वीय बाजाको संग्रह">MeroBaja Pro VST: Eastern Virtual Instruments</strong></a><a href="../madalvst-by-pk/" class="related-card"><small>2024-02-03 · 6 min</small><strong data-ne="नेपाली मादल VST: राष्ट्रिय बाजाको डिजिटल रूप">Nepali Madal VST: Digitizing the National Drum</strong></a>
+          </div>
+        </div>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <strong style="font-family:var(--font-display);color:var(--text);">PR Chapagain <span style="color:var(--gold);" data-t="brand_sub">Labs</span></strong>
+          <span style="margin-left:0.65rem;" data-t="footer_tagline">A world of digital experiments.</span>
+        </div>
+        <div class="footer-links">
+          <a href="../../blog/" data-t="nav_blog">Blog</a>
+          <a href="../../writings/" data-t="nav_writings">Sahitya</a>
+          <a href="../../lab/" data-t="nav_lab">Lab</a>
+          <a href="../../projects/" data-t="nav_projects">Projects</a>
+          <a href="../../madal/" data-t="nav_madal">Madal Room</a>
+          <a href="../../about/" data-t="nav_about">About</a>
+          <a href="../../contact/" data-t="nav_contact">Contact</a>
+          <a href="../../hisabkitab/privacy.html" data-t="footer_privacy">HisabKitab Privacy</a>
+          <a href="../../admin/" data-t="footer_admin">Admin</a>
+        </div>
+      </div>
+      <div class="footer-meta-row">
+        <span>© 2026 PR Chapagain · prchapagain.com.np</span>
+        <div class="footer-socials" aria-label="Social profiles">
+          <a class="footer-social-btn" href="https://github.com/prchapagain" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+          </a>
+          <a class="footer-social-btn" href="https://www.facebook.com/prchapagain/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8.2h2.76l.41-3.2H13.5V8.55c0-.93.26-1.56 1.59-1.56h1.7V4.12a22.7 22.7 0 0 0-2.48-.13c-2.45 0-4.13 1.5-4.13 4.25v2.36H7.4v3.2h2.78V22h3.32Z"/></svg>
+          </a>
+          <a class="footer-social-btn" href="https://www.instagram.com/prchapagain_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a class="footer-social-btn" href="https://t.me/prchapagain" target="_blank" rel="noopener noreferrer" aria-label="Telegram" title="Telegram">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+          </a>
+          <a class="footer-social-btn" href="https://wa.me/9779817417650" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 0 1-12.5 7.3L3 20l1.2-5.3A8.4 8.4 0 1 1 21 11.5Z"/></svg>
+          </a>
+          <a class="footer-social-btn" href="mailto:pharshucg@gmail.com" aria-label="Email" title="Email">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="mobile-dock" aria-label="Mobile realms">
+    <a class="dock-item " href="../../"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg><span data-t="dock_home">Home</span></a><a class="dock-item active" href="../../blog/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg><span data-t="dock_blog">Blog</span></a><a class="dock-item " href="../../writings/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span data-t="dock_writings">Sahitya</span></a><a class="dock-item " href="../../lab/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/></svg><span data-t="dock_lab">Lab</span></a><a class="dock-item " href="../../projects/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg><span data-t="dock_vault">Projects</span></a>
+  </nav>
+
+  <div class="cmd-backdrop" id="cmd-backdrop" role="dialog" aria-modal="true" aria-label="Warp Drive Search">
+    <div class="cmd-dialog">
+      <div class="cmd-input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--gold);"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="cmd-input" data-tp="cmd_ph" placeholder="Search realms, tools, projects, stories, or poems…" autocomplete="off" />
+        <span class="kbd">ESC</span>
+      </div>
+      <div class="cmd-results" id="cmd-results"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="../../assets/js/posts-data.js"></script>
+  <script src="../../assets/js/nepali-tools.js"></script>
+  <script src="../../assets/js/audio-engine.js"></script>
+  <script src="../../assets/js/i18n.js"></script>
+  <script src="../../assets/js/feed-engine.js"></script>
+  <script src="../../assets/js/analytics.js"></script>
+  <script src="../../assets/js/universe.js"></script>
+  <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const U = window.PR_UNIVERSE;
+        const id = "nepdate-patro", totalMins = 6;
+        const art = document.getElementById("post-article");
+        let theme = localStorage.getItem("prlabs_reader_theme") || "dark";
+        let fs = Number(localStorage.getItem("prlabs_reader_fs")) || 19.5;
+        const applyPrefs = () => {
+          document.body.setAttribute("data-reader-theme", theme);
+          art.style.setProperty("--post-fs", fs + "px");
+          document.querySelectorAll("[data-rtheme]").forEach(b => b.classList.toggle("active", b.dataset.rtheme === theme));
+          localStorage.setItem("prlabs_reader_theme", theme);
+          localStorage.setItem("prlabs_reader_fs", String(fs));
+        };
+        applyPrefs();
+        document.querySelectorAll("[data-rtheme]").forEach(b => b.addEventListener("click", () => { theme = b.dataset.rtheme; applyPrefs(); }));
+        document.getElementById("fs-down").addEventListener("click", () => { fs = Math.max(15, fs - 1.5); applyPrefs(); });
+        document.getElementById("fs-up").addEventListener("click", () => { fs = Math.min(27, fs + 1.5); applyPrefs(); });
+        document.getElementById("focus-btn").addEventListener("click", (e) => {
+          const on = document.body.classList.toggle("focus-mode");
+          e.target.classList.toggle("active", on);
+          U.toast(U.t(on ? "toast_focus_on" : "toast_focus_off"));
+        });
+
+        const bar = document.getElementById("reading-progress");
+        const rem = document.getElementById("rem-time");
+        let lastPct = 0;
+        const paintRem = () => {
+          if (!rem) return;
+          const left = Math.max(1, Math.ceil(totalMins * (1 - lastPct / 100)));
+          rem.textContent = lastPct > 94 ? U.t("rd_done") : (U.getLang() === "ne" ? left + " मिनेट बाँकी" : left + "m left");
+        };
+        window.addEventListener("scroll", () => {
+          const doc = document.documentElement;
+          const pct = Math.min(100, Math.max(0, (doc.scrollTop / (doc.scrollHeight - doc.clientHeight || 1)) * 100));
+          lastPct = pct; bar.style.width = pct + "%"; paintRem();
+        }, { passive: true });
+        paintRem();
+
+        const ttsBtn = document.getElementById("tts-btn");
+        let speaking = false;
+        const syncTts = () => { if (ttsBtn) ttsBtn.textContent = speaking ? U.t("rd_stop") : U.t("rd_listen"); };
+        if ("speechSynthesis" in window && ttsBtn) {
+          ttsBtn.addEventListener("click", () => {
+            if (speaking) { window.speechSynthesis.cancel(); speaking = false; ttsBtn.classList.remove("active"); syncTts(); return; }
+            const visible = art.querySelector("[data-lang-block]:not([hidden])") || art;
+            const ut = new SpeechSynthesisUtterance(visible.innerText.slice(0, 3500));
+            ut.lang = U.getLang() === "ne" ? "ne-NP" : "en-US";
+            ut.onend = () => { speaking = false; ttsBtn.classList.remove("active"); syncTts(); };
+            window.speechSynthesis.speak(ut);
+            speaking = true; ttsBtn.classList.add("active"); syncTts();
+          });
+          window.addEventListener("beforeunload", () => window.speechSynthesis.cancel());
+        } else if (ttsBtn) { ttsBtn.style.display = "none"; }
+
+        let bms = JSON.parse(localStorage.getItem("prlabs_bookmarks") || "[]");
+        const bmBtn = document.getElementById("bm-btn");
+        const syncBm = () => { const on = bms.includes(id); bmBtn.classList.toggle("active", on); bmBtn.textContent = U.t(on ? "rd_saved" : "rd_save"); };
+        syncBm();
+        bmBtn.addEventListener("click", () => {
+          bms = bms.includes(id) ? bms.filter(x => x !== id) : [...bms, id];
+          localStorage.setItem("prlabs_bookmarks", JSON.stringify(bms));
+          syncBm();
+          U.toast(U.t(bms.includes(id) ? "toast_saved" : "toast_unsaved"));
+        });
+        window.addEventListener("prlabs:langchange", () => { syncBm(); syncTts(); paintRem(); });
+
+        if (window.PR_FEED) {
+          window.PR_FEED.mountEngagement(document.getElementById("post-engagement"), {
+            postId: id,
+            title: "NepDate Patro: A Comprehensive Nepali Calendar",
+            url: window.location.href,
+            startOpen: true
+          });
+        }
+        
+      });
+      </script>
+</body>
+</html>
